@@ -2,7 +2,7 @@
 title: "pg_auto_failover Maintenance and Priority Support"
 slug: pg_auto_failover
 type: project-page
-description: "Funded maintenance for pg_auto_failover, automated PostgreSQL high availability built on native streaming replication — priority issue handling, SLAs, and quarterly releases."
+description: "Funded maintenance for pg_auto_failover, automated PostgreSQL high availability built on native streaming replication — priority issue handling, triage targets, and quarterly releases."
 ---
 
 <section class="section section_hero_dark">
@@ -107,7 +107,7 @@ description: "Funded maintenance for pg_auto_failover, automated PostgreSQL high
       <p class="subtitle">Keep your HA setup supported through PostgreSQL upgrades</p>
       <p>VMware/Broadcom Tanzu Postgres documents pg_auto_failover as an officially supported HA option, and Microsoft&rsquo;s Citus Data is where it was born. HA software earns its keep on the day it fails over; funding its maintenance is what keeps that day boring, and what keeps compatibility current as PostgreSQL majors ship.</p>
       <p>Work is prioritized through one queue across all four projects,
-      triaged against your tier&rsquo;s SLA, and shipped in quarterly
+      triaged against your tier&rsquo;s triage target, and shipped in quarterly
       releases &mdash; upstream, open source, for everyone.</p>
       <div class="buttons">
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>

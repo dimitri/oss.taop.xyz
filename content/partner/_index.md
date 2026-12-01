@@ -1,5 +1,5 @@
 ---
-title: "PostgreSQL Consultancy Partner Program"
+title: "PostgreSQL Partner Program"
 slug: partner
-description: "Join a structured partner program designed for consultancies delivering PostgreSQL in production. Get priority access, predictable upstream support, and visible credibility."
+description: "Join a structured partner program for consultancies, PostgreSQL vendors and cloud providers. Get priority access, predictable upstream support, and visible credibility."
 ---

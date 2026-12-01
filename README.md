@@ -16,7 +16,7 @@ Open source powers production systems, but maintenance is often unfunded.
 This project provides a simple, productized model:
 
   - Users fund the tools they depend on
-  - Work is prioritized through a queue + SLA
+  - Work is prioritized through a queue + triage targets
   - Fixes and improvements ship in quarterly releases
 
 The result is predictable, accountable upstream maintenance.

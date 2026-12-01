@@ -2,7 +2,7 @@
 title: "pgloader Maintenance and Priority Support"
 slug: pgloader
 type: project-page
-description: "Funded maintenance for pgloader, the MySQL, SQLite and MS SQL Server to PostgreSQL migration tool — priority issue handling, SLAs, and quarterly releases."
+description: "Funded maintenance for pgloader, the MySQL, SQLite and MS SQL Server to PostgreSQL migration tool — priority issue handling, triage targets, and quarterly releases."
 ---
 
 <section class="section section_hero_dark">
@@ -109,7 +109,7 @@ description: "Funded maintenance for pgloader, the MySQL, SQLite and MS SQL Serv
       <p class="subtitle">Keep MySQL and MS SQL Server migrations working</p>
       <p>If a migration on your roadmap depends on pgloader, funding its maintenance is what turns "someone will get to it" into a date. Sponsored work here has a track record: MS SQL Server support exists because Redpill Linpro paid for it, and it shipped free for everyone.</p>
       <p>Work is prioritized through one queue across all four projects,
-      triaged against your tier&rsquo;s SLA, and shipped in quarterly
+      triaged against your tier&rsquo;s triage target, and shipped in quarterly
       releases &mdash; upstream, open source, for everyone.</p>
       <p>Not looking to fund maintenance, but to run the migration
       yourself? <a href="https://mysqltopgsql.com/course/" target="_blank" rel="noopener">Migrating
