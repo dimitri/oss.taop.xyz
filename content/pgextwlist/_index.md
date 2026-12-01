@@ -2,7 +2,7 @@
 title: "pgextwlist Maintenance and Priority Support"
 slug: pgextwlist
 type: project-page
-description: "Funded maintenance for pgextwlist, PostgreSQL extension whitelisting for non-superuser tenants — priority issue handling, SLAs, and quarterly releases."
+description: "Funded maintenance for pgextwlist, PostgreSQL extension whitelisting for non-superuser tenants — priority issue handling, triage targets, and quarterly releases."
 ---
 
 <section class="section section_hero_dark">
@@ -106,7 +106,7 @@ description: "Funded maintenance for pgextwlist, PostgreSQL extension whitelisti
       <p class="subtitle">Keep extension whitelisting current with every PostgreSQL major</p>
       <p>Aiven, Zalando (bundled in its Spilo image) and Microsoft Azure Database for PostgreSQL all ship pgextwlist to their own customers. A platform that offers extensions to tenants inherits this code&rsquo;s compatibility with every new PostgreSQL major; funding its maintenance is how that stays someone&rsquo;s job.</p>
       <p>Work is prioritized through one queue across all four projects,
-      triaged against your tier&rsquo;s SLA, and shipped in quarterly
+      triaged against your tier&rsquo;s triage target, and shipped in quarterly
       releases &mdash; upstream, open source, for everyone.</p>
       <div class="buttons">
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>

@@ -2,7 +2,7 @@
 title: "pgcopydb Maintenance and Priority Support"
 slug: pgcopydb
 type: project-page
-description: "Funded maintenance for pgcopydb, the PostgreSQL-to-PostgreSQL copy and major-version upgrade tool — priority issue handling, SLAs, and quarterly releases."
+description: "Funded maintenance for pgcopydb, the PostgreSQL-to-PostgreSQL copy and major-version upgrade tool — priority issue handling, triage targets, and quarterly releases."
 ---
 
 <section class="section section_hero_dark">
@@ -107,7 +107,7 @@ description: "Funded maintenance for pgcopydb, the PostgreSQL-to-PostgreSQL copy
       <p class="subtitle">Keep your upgrade path supported</p>
       <p>Microsoft, PlanetScale, Neon, Timescale and Meltwater all run pgcopydb in production. If your major-version upgrade or provider migration depends on it, funding its maintenance buys a defined response time on the bug you hit during the cutover window &mdash; the one moment when waiting is most expensive.</p>
       <p>Work is prioritized through one queue across all four projects,
-      triaged against your tier&rsquo;s SLA, and shipped in quarterly
+      triaged against your tier&rsquo;s triage target, and shipped in quarterly
       releases &mdash; upstream, open source, for everyone.</p>
       <div class="buttons">
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>
