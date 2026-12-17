@@ -95,7 +95,7 @@ description: "What membership buys, what it does not, and the process behind it:
       <p class="subtitle">What "ahead of the public queue" means precisely</p>
       <ol class="priority_list">
         <li><strong>Security reports and data-loss bugs come first, for everyone,</strong> whatever the tier. Funding never buys a place ahead of a vulnerability.</li>
-        <li><strong>Funded tiers next,</strong> in the order they are reported. Sponsor and Gold partners also get reserved development time.</li>
+        <li><strong>Funded tiers next,</strong> in the order they are reported. Sponsor members and Platinum partners also get reserved development time.</li>
         <li><strong>The public queue last,</strong> best effort, as before.</li>
       </ol>
       <p>A Priority fix puts one blocker you name at the top of the funded queue and schedules it for the next release.</p>
