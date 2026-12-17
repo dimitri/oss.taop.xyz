@@ -8,7 +8,7 @@ period, per project, with its link, its author, and which pull request fixed
 which issue. Authors other than the maintainers are flagged as contributors,
 so the letter can thank them. The ledger shortcode renders the file.
 """
-import json, subprocess, sys, pathlib
+import datetime, json, subprocess, sys, pathlib
 
 PROJECTS = [
     ("pgloader", "dimitri/pgloader"),
@@ -31,6 +31,39 @@ def opened(kind, repo, start, end):
                "-L", "500", "--json", "number,title,author,url,state")
     return [{"n": i["number"], "title": i["title"], "url": i["url"], "by": i["author"]["login"],
              "state": i["state"].lower()} for i in sorted(items, key=lambda i: i["number"])]
+
+
+def backlog(repo, start, end):
+    """Open issues and pull requests, and how many are still waiting for a
+    first maintainer reply, at the start of the period and at its end (or
+    today, if the period is not over). Outside contributors only count as
+    waiting; a maintainer's own items never do."""
+    asof = min(end, datetime.date.today().isoformat())
+    items = {
+        "issues": gh("issue", "list", "-R", repo, "--state", "all", "-L", "3000",
+                     "--json", "number,author,createdAt,closedAt,comments"),
+        "prs": gh("pr", "list", "-R", repo, "--state", "all", "-L", "3000",
+                  "--json", "number,author,createdAt,closedAt,comments,reviews"),
+    }
+
+    def at(t):
+        out = {"issues": 0, "prs": 0, "waitingIssues": 0, "waitingPRs": 0}
+        for kind, rows in items.items():
+            for r in rows:
+                if r["createdAt"] >= t or (r["closedAt"] and r["closedAt"] < t):
+                    continue
+                out[kind] += 1
+                if r["author"]["login"] in MAINTAINERS:
+                    continue
+                replies = [c["author"]["login"] for c in r["comments"]
+                           if c["createdAt"] < t and c["author"]["login"] in MAINTAINERS]
+                replies += [v["author"]["login"] for v in r.get("reviews") or []
+                            if (v.get("submittedAt") or "") < t and v["author"]["login"] in MAINTAINERS]
+                if not replies:
+                    out["waiting" + ("Issues" if kind == "issues" else "PRs")] += 1
+        return out
+
+    return {"asOf": asof, "start": at(start + "T00:00:00Z"), "end": at(asof + "T23:59:59Z")}
 
 
 def main(slug, start, end):
@@ -60,6 +93,7 @@ def main(slug, start, end):
         projects.append({"name": name, "repo": repo, "merged": merged, "closed": closed,
                          "issues": resolved, "releases": releases,
                          "lastRelease": latest,
+                         "backlog": backlog(repo, start, end),
                          "opened": {"prs": opened("pr", repo, start, end),
                                     "issues": opened("issue", repo, start, end)}})
     data = {"from": start, "to": end, "maintainers": sorted(MAINTAINERS),

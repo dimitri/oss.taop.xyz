@@ -23,6 +23,21 @@
     <div><dt>Releases</dt><dd>{{ $releases }}</dd></div>
   </dl>
   <p class="ledger-pulse">The community opened <b>{{ $comPRs }}</b> pull requests and <b>{{ $comIssues }}</b> issues across the four projects this quarter.</p>
+  <h4 class="ledger-backlog-title">Still open at the end of the quarter</h4>
+  <table class="backlog-table">
+    <thead><tr><th>Project</th><th>Open issues</th><th>Open pull requests</th><th>Waiting for a first reply</th><th>Open, change over the quarter</th></tr></thead>
+    <tbody>
+    {{- $oi := 0 }}{{ $op := 0 }}{{ $wi := 0 }}{{ $d0 := 0 }}
+    {{- range $d.projects }}
+    {{- $b := .backlog }}
+      {{- $oi = add $oi $b.end.issues }}{{ $op = add $op $b.end.prs }}{{ $wi = add $wi (add $b.end.waitingIssues $b.end.waitingPRs) }}
+      {{- $delta := sub (add $b.end.issues $b.end.prs) (add $b.start.issues $b.start.prs) }}{{ $d0 = add $d0 $delta }}
+      <tr><th scope="row"><a href="#ledger-{{ .name }}">{{ .name }}</a></th><td>{{ $b.end.issues }}</td><td>{{ $b.end.prs }}</td><td>{{ add $b.end.waitingIssues $b.end.waitingPRs }}</td><td class="delta">{{ printf "%+d" (int $delta) }}</td></tr>
+    {{- end }}
+      <tr class="total"><th scope="row">All four</th><td>{{ $oi }}</td><td>{{ $op }}</td><td>{{ $wi }}</td><td class="delta">{{ printf "%+d" (int $d0) }}</td></tr>
+    </tbody>
+  </table>
+  <p class="ledger-note">As of {{ (index $d.projects 0).backlog.asOf }}. Waiting means an outside contributor&rsquo;s issue or pull request that has no comment or review from a maintainer yet. My own pull requests are open items but never waiting.</p>
   <p class="ledger-jump">Jump to:
     {{- range $d.projects }} <a href="#ledger-{{ .name }}">{{ .name }}</a>{{ end }}
   </p>

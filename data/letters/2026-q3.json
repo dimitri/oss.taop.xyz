@@ -119,6 +119,21 @@
     "url": "https://github.com/dimitri/pgloader/releases/tag/v4-dev",
     "date": "2026-06-20"
    },
+   "backlog": {
+    "asOf": "2026-09-30",
+    "start": {
+     "issues": 18,
+     "prs": 0,
+     "waitingIssues": 7,
+     "waitingPRs": 0
+    },
+    "end": {
+     "issues": 28,
+     "prs": 3,
+     "waitingIssues": 17,
+     "waitingPRs": 3
+    }
+   },
    "opened": {
     "prs": [
      {
@@ -359,6 +374,21 @@
     "tag": "v0.18",
     "url": "https://github.com/dimitri/pgcopydb/releases/tag/v0.18",
     "date": "2026-06-27"
+   },
+   "backlog": {
+    "asOf": "2026-09-30",
+    "start": {
+     "issues": 8,
+     "prs": 7,
+     "waitingIssues": 5,
+     "waitingPRs": 0
+    },
+    "end": {
+     "issues": 22,
+     "prs": 18,
+     "waitingIssues": 19,
+     "waitingPRs": 11
+    }
    },
    "opened": {
     "prs": [
@@ -1242,6 +1272,21 @@
     "url": "https://github.com/hapostgres/pg_auto_failover/releases/tag/v2.2",
     "date": "2025-04-03"
    },
+   "backlog": {
+    "asOf": "2026-09-30",
+    "start": {
+     "issues": 104,
+     "prs": 21,
+     "waitingIssues": 100,
+     "waitingPRs": 19
+    },
+    "end": {
+     "issues": 89,
+     "prs": 21,
+     "waitingIssues": 86,
+     "waitingPRs": 15
+    }
+   },
    "opened": {
     "prs": [
      {
@@ -1780,6 +1825,21 @@
     "tag": "v1.20",
     "url": "https://github.com/dimitri/pgextwlist/releases/tag/v1.20",
     "date": "2026-07-08"
+   },
+   "backlog": {
+    "asOf": "2026-09-30",
+    "start": {
+     "issues": 1,
+     "prs": 0,
+     "waitingIssues": 1,
+     "waitingPRs": 0
+    },
+    "end": {
+     "issues": 0,
+     "prs": 0,
+     "waitingIssues": 0,
+     "waitingPRs": 0
+    }
    },
    "opened": {
     "prs": [

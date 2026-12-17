@@ -728,3 +728,11 @@ body.oss .letter-body .ledger a.ledger-t { color: var(--ink); }
 body.oss .letter-body .ledger a.ledger-t:hover { color: var(--sky); }
 body.oss .letter-body .ledger a.ledger-n { text-decoration: none; }
 body.oss .letter-body .ledger-jump a { text-decoration: none; }
+body.oss .ledger-backlog-title { margin: 30px 0 6px; font: 700 12px 'Lato', sans-serif; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); }
+body.oss .letter-body .backlog-table { max-width: 100%; }
+body.oss .backlog-table th:not(:first-child), body.oss .backlog-table td { text-align: right; }
+body.oss .backlog-table tbody th { font: 500 16px 'Bookman', Georgia, serif; }
+body.oss .backlog-table tbody th a { text-decoration: none; color: var(--plum); }
+body.oss .backlog-table .total th, body.oss .backlog-table .total td { border-top: 2px solid var(--plum); font-weight: 700; }
+@media (max-width: 720px) { body.oss .backlog-table { font-size: 13px; } body.oss .backlog-table th, body.oss .backlog-table td { padding: 8px 6px; } }
+
