@@ -350,7 +350,7 @@ body.oss .section .proof-line cite {
    fixed at two columns so the paragraphs keep a readable measure. */
 body.oss .section .cost-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
   margin-top: 26px;
   text-align: left;
@@ -375,7 +375,7 @@ body.oss .section .cost-card i {
 }
 body.oss .section .cost-card h3 { font: 500 19px 'Bookman', Georgia, serif; color: var(--plum); margin: 0 0 8px; }
 body.oss .section .cost-card p { font: 14.5px/1.6 'Lato', sans-serif; color: var(--ink-soft); margin: 0; }
-@media (max-width: 720px) { body.oss .section .cost-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { body.oss .section .cost-grid { grid-template-columns: 1fr; } }
 
 /* ---- Tier cards. Name, price, who it's for, one concrete benefit, one
    CTA. A scannable card per tier converts where a dense comparison table
