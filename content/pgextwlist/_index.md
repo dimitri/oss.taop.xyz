@@ -1,15 +1,15 @@
 ---
-title: "pgextwlist Maintenance and Priority Support"
+title: "pgextwlist Funded Maintenance"
 slug: pgextwlist
 type: project-page
-description: "Funded maintenance for pgextwlist, PostgreSQL extension whitelisting for non-superuser tenants — priority issue handling, triage targets, and quarterly releases."
+description: "Funded maintenance for pgextwlist, PostgreSQL extension whitelisting for non-superuser tenants — a first assessment within a week, and a quarterly release cadence that funding makes possible."
 ---
 
 <section class="section section_hero_dark">
   <div class="wrapper">
     <div class="content">
       <p class="hero-kicker">Funded upstream maintenance</p>
-      <h1>pgextwlist Maintenance and Priority Support</h1>
+      <h1>pgextwlist Funded Maintenance</h1>
       <p class="subtitle">Offer CREATE EXTENSION to tenants who must never hold superuser</p>
       <p>pgextwlist intercepts <code>CREATE EXTENSION</code>, runs whitelisted extensions under superuser privileges, and drops those privileges before returning control to the caller. It is a small piece of software, and it is load-bearing everywhere it runs: without it, a managed PostgreSQL platform simply cannot offer PostGIS or pgcrypto to its customers.</p>
       <div class="hero-proof">
@@ -105,9 +105,10 @@ description: "Funded maintenance for pgextwlist, PostgreSQL extension whitelisti
       <h2>Fund pgextwlist Maintenance</h2>
       <p class="subtitle">Keep extension whitelisting current with every PostgreSQL major</p>
       <p>Aiven, Zalando (bundled in its Spilo image) and Microsoft Azure Database for PostgreSQL all ship pgextwlist to their own customers. A platform that offers extensions to tenants inherits this code&rsquo;s compatibility with every new PostgreSQL major; funding its maintenance is how that stays someone&rsquo;s job.</p>
-      <p>Work is prioritized through one queue across all four projects,
-      triaged against your tier&rsquo;s triage target, and shipped in quarterly
-      releases &mdash; upstream, open source, for everyone.</p>
+      <p>Work goes through one queue across all four projects: funded tiers
+      get a written first assessment within 5 business days (a target, not a
+      guarantee), and releases target a quarterly cadence that funding makes
+      possible &mdash; upstream, open source, for everyone.</p>
       <div class="buttons">
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>
         <a href="/roadmap/#pgextwlist" class="btn btn-secondary">See This Project&rsquo;s Backlog</a>

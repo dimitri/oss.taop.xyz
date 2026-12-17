@@ -645,3 +645,23 @@ body.oss .section .tier-badge-scarce {
    list's last hairline, reading as a fourth row rather than as the
    passage that closes the section. */
 body.oss .list-divided + .two_col_text { margin-top: 30px; }
+
+/* ---- Tier groups, the responsiveness table and the quarterly letters. */
+body.oss .section .tier-group { font: 500 18px 'Bookman', Georgia, serif; color: var(--plum); margin: 36px 0 -12px; }
+body.oss .section .tier-group:first-of-type { margin-top: 28px; }
+
+body.oss .evidence-table-wrap { overflow-x: auto; margin: 26px 0 8px; }
+body.oss .evidence-table { width: 100%; border-collapse: collapse; font: 400 14.5px/1.5 'Lato', sans-serif; color: var(--ink); }
+body.oss .evidence-table th, body.oss .evidence-table td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--rule); vertical-align: top; }
+body.oss .evidence-table thead th { font: 700 12px 'Lato', sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+body.oss .evidence-table tbody th { font: 500 16px 'Bookman', Georgia, serif; color: var(--plum); width: 20%; }
+body.oss .evidence-table td:nth-child(n+3), body.oss .evidence-table thead th:nth-child(n+3) { font-variant-numeric: tabular-nums; }
+body.oss .evidence-table .evidence-after td { color: var(--ink); font-weight: 700; }
+
+body.oss .letters-list { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-direction: column; gap: 22px; }
+body.oss .letters-list li { border-top: 1px solid var(--rule); padding-top: 18px; }
+body.oss .letters-list h2 { font: 500 22px 'Bookman', Georgia, serif; margin: 0 0 4px; }
+body.oss .letters-list time, body.oss .letter-date { font: 400 13px 'Lato', sans-serif; color: var(--ink-soft); }
+body.oss .letter-body { max-width: 720px; font: 400 16px/1.7 'Lato', sans-serif; color: var(--ink); }
+body.oss .letter-body h2 { font: 500 22px 'Bookman', Georgia, serif; color: var(--plum); margin: 32px 0 6px; }
+body.oss .letter-body p { margin: 0 0 14px; }

@@ -1,0 +1,28 @@
+{{ partial "head.html" . }}
+{{ partial "header.html" . }}
+<section class="section section_hero_dark">
+  <div class="wrapper">
+    <div class="content">
+      <p class="hero-kicker">Four times a year</p>
+      <h1>{{ .Title }}</h1>
+      <p class="subtitle">What shipped, what did not, what comes next &mdash; with the responsiveness numbers</p>
+      <p>Public, so anyone can judge whether funded maintenance is working. To get each letter by email, <a href="https://yesql.fr/en/members/">subscribe on yesql.fr</a>.</p>
+    </div>
+  </div>
+</section>
+<section class="section section_letters">
+  <div class="wrapper">
+    <div class="content">
+      <ul class="letters-list">
+        {{- range .Pages.ByDate.Reverse }}
+        <li>
+          <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+          {{- with .Params.summary }}<p>{{ . }}</p>{{ end }}
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</section>
+{{ partial "footer.html" . }}

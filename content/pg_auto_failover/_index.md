@@ -1,15 +1,15 @@
 ---
-title: "pg_auto_failover Maintenance and Priority Support"
+title: "pg_auto_failover Funded Maintenance"
 slug: pg_auto_failover
 type: project-page
-description: "Funded maintenance for pg_auto_failover, automated PostgreSQL high availability built on native streaming replication — priority issue handling, triage targets, and quarterly releases."
+description: "Funded maintenance for pg_auto_failover, automated PostgreSQL high availability built on native streaming replication — a first assessment within a week, and a quarterly release cadence that funding makes possible."
 ---
 
 <section class="section section_hero_dark">
   <div class="wrapper">
     <div class="content">
       <p class="hero-kicker">Funded upstream maintenance</p>
-      <h1>pg_auto_failover Maintenance and Priority Support</h1>
+      <h1>pg_auto_failover Funded Maintenance</h1>
       <p class="subtitle">Automated PostgreSQL high availability, without an external consensus cluster to babysit</p>
       <p>pg_auto_failover runs a monitor that tracks the health of primary and standby nodes, promotes a standby when the primary fails, and reconfigures the cluster on its own. It is built on PostgreSQL&rsquo;s own replication, which is what keeps its behaviour something you can reason about and test rather than trust blindly.</p>
       <div class="hero-proof">
@@ -104,11 +104,12 @@ description: "Funded maintenance for pg_auto_failover, automated PostgreSQL high
   <div class="wrapper">
     <div class="content">
       <h2>Fund pg_auto_failover Maintenance</h2>
-      <p class="subtitle">Keep your HA setup supported through PostgreSQL upgrades</p>
+      <p class="subtitle">Keep your HA setup maintained through PostgreSQL upgrades</p>
       <p>VMware/Broadcom Tanzu Postgres documents pg_auto_failover as an officially supported HA option, and Microsoft&rsquo;s Citus Data is where it was born. HA software earns its keep on the day it fails over; funding its maintenance is what keeps that day boring, and what keeps compatibility current as PostgreSQL majors ship.</p>
-      <p>Work is prioritized through one queue across all four projects,
-      triaged against your tier&rsquo;s triage target, and shipped in quarterly
-      releases &mdash; upstream, open source, for everyone.</p>
+      <p>Work goes through one queue across all four projects: funded tiers
+      get a written first assessment within 5 business days (a target, not a
+      guarantee), and releases target a quarterly cadence that funding makes
+      possible &mdash; upstream, open source, for everyone.</p>
       <div class="buttons">
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>
         <a href="/roadmap/#pg_auto_failover" class="btn btn-secondary">See This Project&rsquo;s Backlog</a>

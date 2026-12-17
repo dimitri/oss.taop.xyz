@@ -1,15 +1,15 @@
 ---
-title: "pgloader Maintenance and Priority Support"
+title: "pgloader Funded Maintenance"
 slug: pgloader
 type: project-page
-description: "Funded maintenance for pgloader, the MySQL, SQLite and MS SQL Server to PostgreSQL migration tool — priority issue handling, triage targets, and quarterly releases."
+description: "Funded maintenance for pgloader, the MySQL, SQLite and MS SQL Server to PostgreSQL migration tool — a first assessment within a week, and a quarterly release cadence that funding makes possible."
 ---
 
 <section class="section section_hero_dark">
   <div class="wrapper">
     <div class="content">
       <p class="hero-kicker">Funded upstream maintenance</p>
-      <h1>pgloader Maintenance and Priority Support</h1>
+      <h1>pgloader Funded Maintenance</h1>
       <p class="subtitle">Migrating MySQL, SQLite or MS SQL Server to PostgreSQL, on a schedule you can commit to</p>
       <p>pgloader connects to the source database, converts the schema to PostgreSQL conventions, and loads the data in parallel from a single command. It has been maintained since 2005 and is the tool named in nearly every MySQL-to-PostgreSQL migration guide written since. This page is about funding that maintenance &mdash; the tool itself is free, and stays that way.</p>
       <div class="hero-proof">
@@ -107,10 +107,11 @@ description: "Funded maintenance for pgloader, the MySQL, SQLite and MS SQL Serv
     <div class="content">
       <h2>Fund pgloader Maintenance</h2>
       <p class="subtitle">Keep MySQL and MS SQL Server migrations working</p>
-      <p>If a migration on your roadmap depends on pgloader, funding its maintenance is what turns "someone will get to it" into a date. Sponsored work here has a track record: MS SQL Server support exists because Redpill Linpro paid for it, and it shipped free for everyone.</p>
-      <p>Work is prioritized through one queue across all four projects,
-      triaged against your tier&rsquo;s triage target, and shipped in quarterly
-      releases &mdash; upstream, open source, for everyone.</p>
+      <p>If a migration on your roadmap depends on pgloader, funding its maintenance is what turns "someone will get to it" into a first assessment within a week. Sponsored work here has a track record: MS SQL Server support exists because Redpill Linpro paid for it, and it shipped free for everyone.</p>
+      <p>Work goes through one queue across all four projects: funded tiers
+      get a written first assessment within 5 business days (a target, not a
+      guarantee), and releases target a quarterly cadence that funding makes
+      possible &mdash; upstream, open source, for everyone.</p>
       <p>Not looking to fund maintenance, but to run the migration
       yourself? <a href="https://mysqltopgsql.com/course/" target="_blank" rel="noopener">Migrating
       to PostgreSQL</a> is the course for that &mdash; 16 modules, six on the

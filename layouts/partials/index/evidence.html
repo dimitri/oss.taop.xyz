@@ -1,0 +1,35 @@
+{{/* The "what are we actually selling" proof. Public numbers from the
+     GitHub issue trackers: share of outside issues and pull requests that
+     got a first maintainer reply within a week, by period. Periods mark
+     when each project's funding ended (no employer names on purpose).
+
+     NUMBERS ARE A SNAPSHOT (17 December 2026), recomputed each quarter for
+     the letter; the period boundaries for pg_auto_failover (end of 2022),
+     pgcopydb (end of 2024) and the end of the pgloader 2017-2020 stretch
+     are the owner's to confirm before this merges. */}}
+<section class="section section_evidence" id="evidence">
+  <div class="wrapper">
+    <div class="content">
+      <h2 class="h-lead"><i class="fa-solid fa-chart-line section-icon"></i>What Funding Changed</h2>
+      <p class="subtitle">Public numbers, from the GitHub issue trackers &mdash; checkable by anyone</p>
+      <p>While these projects were funded, most issues and pull requests from outside contributors got a first maintainer reply within a week. When the funding ended, that stopped. This is what membership is meant to reverse &mdash; and the numbers are republished in every quarterly letter, so you can see whether it worked.</p>
+      <div class="evidence-table-wrap">
+        <table class="evidence-table">
+          <thead>
+            <tr><th>Project</th><th>Period</th><th>Issues: first reply within 7 days</th><th>Pull requests: first reply within 7 days</th></tr>
+          </thead>
+          <tbody>
+            <tr><th rowspan="2">pg_auto_failover</th><td>Funded, to end of 2022</td><td>69%</td><td>76%</td></tr>
+            <tr class="evidence-after"><td>Unfunded, since 2023</td><td>11%</td><td>8%</td></tr>
+            <tr><th rowspan="2">pgcopydb</th><td>Funded, to end of 2024</td><td>76%</td><td>86%</td></tr>
+            <tr class="evidence-after"><td>Unfunded, since 2025</td><td>13%</td><td>36%</td></tr>
+            <tr><th rowspan="3">pgloader</th><td>Funded, 2012&ndash;2016</td><td>95%</td><td>97%</td></tr>
+            <tr class="evidence-mid"><td>Unfunded, 2017&ndash;2020</td><td>73%</td><td>75%</td></tr>
+            <tr class="evidence-after"><td>Unfunded, since 2021</td><td>10%</td><td>26%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tier-note">Outside contributors only. A first reply is the first comment by a maintainer; for pull requests, a merge or a close also counts. Issues closed without a maintainer reply are not counted. Computed from the GitHub API on 17 December 2026.</p>
+    </div>
+  </div>
+</section>
