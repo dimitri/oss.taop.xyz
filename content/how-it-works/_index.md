@@ -13,7 +13,7 @@ description: "What membership buys, what it does not, and the process behind it:
       <p>The software is open source, as is, best effort. Funding pays for the maintainer's time, so the tools keep being maintained and get my full focus. What I commit to is how the work is done, in the open, and I publish whether I kept those commitments. I do not promise outcomes.</p>
       <div class="buttons">
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>
-        <a href="/letters/" class="btn btn-secondary">Read the Quarterly Letter</a>
+        <a href="/letters/" class="btn btn-secondary">Read the Latest Report</a>
       </div>
     </div>
   </div>
@@ -29,7 +29,7 @@ description: "What membership buys, what it does not, and the process behind it:
           <i class="fa-solid fa-circle-check"></i>
           <div>
             <h3>You buy</h3>
-            <p>Continuity: the four tools stay maintained, with the companies that run them funding the work together. A written first assessment of your issues within 5 business days (a target). Your issues looked at ahead of the public queue. A say in the roadmap, at the level of your tier. Access to the author, asynchronously, by GitHub or email, within the same 5-business-day target. A public quarterly letter that shows what was done.</p>
+            <p>Continuity: the four tools stay maintained, with the companies that run them funding the work together. A written first assessment of your issues within 5 business days (a target). Your issues looked at ahead of the public queue. A say in the roadmap, at the level of your tier. Access to the author, asynchronously, by GitHub or email, within the same 5-business-day target. A public quarterly report that shows what was done.</p>
           </div>
         </div>
         <div class="list-divided-item">
