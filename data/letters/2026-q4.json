@@ -18,9 +18,72 @@
    "closed": [],
    "issues": [],
    "releases": [],
+   "lastRelease": {
+    "tag": "v4-dev",
+    "url": "https://github.com/dimitri/pgloader/releases/tag/v4-dev",
+    "date": "2026-06-20"
+   },
    "opened": {
-    "prs": 4,
-    "issues": 4
+    "prs": [
+     {
+      "n": 1783,
+      "title": "fix(fkeys): re-create fkeys from tables outside the load scope",
+      "url": "https://github.com/dimitri/pgloader/pull/1783",
+      "by": "RegWin32",
+      "state": "open"
+     },
+     {
+      "n": 1784,
+      "title": "fix(v4): load SQLite BLOB columns as bytea",
+      "url": "https://github.com/dimitri/pgloader/pull/1784",
+      "by": "ritojoao",
+      "state": "open"
+     },
+     {
+      "n": 1785,
+      "title": "fix(mssql): apply INCLUDING/EXCLUDING before per-table catalog queries",
+      "url": "https://github.com/dimitri/pgloader/pull/1785",
+      "by": "George-Fam",
+      "state": "open"
+     },
+     {
+      "n": 1787,
+      "title": "Add a security policy",
+      "url": "https://github.com/dimitri/pgloader/pull/1787",
+      "by": "dimitri",
+      "state": "open"
+     }
+    ],
+    "issues": [
+     {
+      "n": 1778,
+      "title": "A question about data sources and links to pgloader documentation",
+      "url": "https://github.com/dimitri/pgloader/issues/1778",
+      "by": "xinferum",
+      "state": "open"
+     },
+     {
+      "n": 1781,
+      "title": "MySQL -> PostgreSQL varchar and char conversions",
+      "url": "https://github.com/dimitri/pgloader/issues/1781",
+      "by": "mahlonsmith",
+      "state": "open"
+     },
+     {
+      "n": 1782,
+      "title": "v4 (Clojure) SQLite → PostgreSQL: BLOB columns loaded as `[B@<hash>` (JVM byte[] toString) instead of binary data",
+      "url": "https://github.com/dimitri/pgloader/issues/1782",
+      "by": "thekad",
+      "state": "open"
+     },
+     {
+      "n": 1786,
+      "title": "MSSQL Server > PostgreSQL DataType Conversion",
+      "url": "https://github.com/dimitri/pgloader/issues/1786",
+      "by": "cjaxsn",
+      "state": "open"
+     }
+    ]
    }
   },
   {
@@ -229,9 +292,289 @@
     }
    ],
    "releases": [],
+   "lastRelease": {
+    "tag": "v0.18",
+    "url": "https://github.com/dimitri/pgcopydb/releases/tag/v0.18",
+    "date": "2026-06-27"
+   },
    "opened": {
-    "prs": 28,
-    "issues": 11
+    "prs": [
+     {
+      "n": 1061,
+      "title": "Skip logical decoding messages in transform",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1061",
+      "by": "vgul",
+      "state": "closed"
+     },
+     {
+      "n": 1062,
+      "title": "follow: stop losing the tail of a cutover (keepalive cursor + pipeline flush)",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1062",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1064,
+      "title": "feat: replicate DDL over logical decoding as a typed message",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1064",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1065,
+      "title": "fix: follow --endpos --current is unreachable for all 3 supported plugins",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1065",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1066,
+      "title": "lexer/parser rewrite for the Archive TOC parser",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1066",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1067,
+      "title": "fix(list progress): read bytes from s_table_size and open the catalog read-only",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1067",
+      "by": "kbarber",
+      "state": "merged"
+     },
+     {
+      "n": 1068,
+      "title": "fix: reconnect CREATE INDEX worker when its idle target connection was closed",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1068",
+      "by": "coreypurcell",
+      "state": "closed"
+     },
+     {
+      "n": 1069,
+      "title": "fix: flush the apply pipeline after every COMMIT, not just at endpos/shutdown",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1069",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1070,
+      "title": "Recover pipeline-mode throughput after the apply-flush fix, and fix a data-loss bug found along the way",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1070",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1071,
+      "title": "fix: don't hold the CREATE INDEX worker's target connection idle",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1071",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1072,
+      "title": "chore: remove pgcopydb restore parse-list",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1072",
+      "by": "dimitri",
+      "state": "closed"
+     },
+     {
+      "n": 1073,
+      "title": "follow: --enable-failover slot, restart failed sub-processes (MaxR/MaxT)",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1073",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1074,
+      "title": "follow: make the SQLite spools cheap to read and to commit (throughput x300, latency 62 ms to 1 ms)",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1074",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1075,
+      "title": "fix: copy identity sequences owned by partitioned tables",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1075",
+      "by": "PaulyFleming",
+      "state": "merged"
+     },
+     {
+      "n": 1076,
+      "title": "CDC: locate a REPLICA IDENTITY FULL row by its primary key",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1076",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1077,
+      "title": "follow: report what receive has spooled as flushed, not what apply committed (v0.18 regression)",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1077",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1078,
+      "title": "follow: transform and apply a large transaction while receive is still spooling it",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1078",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1079,
+      "title": "test: cover TABLE ATTACH and INDEX ATTACH in toc-coverage",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1079",
+      "by": "PaulyFleming",
+      "state": "merged"
+     },
+     {
+      "n": 1080,
+      "title": "fix: rebuild multi-host URIs without corrupting the host/port list",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1080",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1081,
+      "title": "Fix/temp schema exclude",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1081",
+      "by": "psoo",
+      "state": "open"
+     },
+     {
+      "n": 1082,
+      "title": "Fix stream sentinel get --json reporting startpos as endpos",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1082",
+      "by": "ritojoao",
+      "state": "open"
+     },
+     {
+      "n": 1083,
+      "title": "Do not TRUNCATE a split table on --resume when some parts are done",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1083",
+      "by": "ritojoao",
+      "state": "open"
+     },
+     {
+      "n": 1086,
+      "title": "fix: make --resume converge under target connection loss",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1086",
+      "by": "kbarber",
+      "state": "open"
+     },
+     {
+      "n": 1087,
+      "title": "fix: read split-table ranges in the exported snapshot",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1087",
+      "by": "coreypurcell",
+      "state": "open"
+     },
+     {
+      "n": 1091,
+      "title": "feat: call replication origin functions through PGCOPYDB_REPLICATION_SCHEMA",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1091",
+      "by": "coreypurcell",
+      "state": "open"
+     },
+     {
+      "n": 1092,
+      "title": "fix: skip event triggers whose function is in an excluded schema",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1092",
+      "by": "valeriecodes",
+      "state": "open"
+     },
+     {
+      "n": 1095,
+      "title": "Fix transmitted bytes and copy duration in per-table summary",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1095",
+      "by": "igo-git",
+      "state": "open"
+     },
+     {
+      "n": 1099,
+      "title": "Add a security policy",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1099",
+      "by": "dimitri",
+      "state": "open"
+     }
+    ],
+    "issues": [
+     {
+      "n": 1060,
+      "title": "follow: logical decoding messages (wal2json \"M\") stop apply; on main follow then reports endpos reached with changes missing",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1060",
+      "by": "vgul",
+      "state": "closed"
+     },
+     {
+      "n": 1063,
+      "title": "Truncate data with continue operation with --resume and --split-larger-than--split-tables-larger-than",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1063",
+      "by": "ducquangkstn",
+      "state": "open"
+     },
+     {
+      "n": 1084,
+      "title": "follow: apply leaves a closed output.db that still holds committed transactions, and skips them",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1084",
+      "by": "JoeSouthan",
+      "state": "open"
+     },
+     {
+      "n": 1085,
+      "title": "follow: rows of a COPY on the source collapse to one per heap page in output.db",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1085",
+      "by": "JoeSouthan",
+      "state": "open"
+     },
+     {
+      "n": 1088,
+      "title": "pgcopydb stream: event-trigger: unknown command",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1088",
+      "by": "freem01",
+      "state": "open"
+     },
+     {
+      "n": 1089,
+      "title": "FATAL  Failed to register semaphore <num>: resource array counts 16 items already",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1089",
+      "by": "mbanck-cd",
+      "state": "open"
+     },
+     {
+      "n": 1090,
+      "title": "pgcopydb clone --all-databases disregards tablespaces",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1090",
+      "by": "mbanck-cd",
+      "state": "open"
+     },
+     {
+      "n": 1093,
+      "title": "Fails to parse column comments",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1093",
+      "by": "mbanck-cd",
+      "state": "open"
+     },
+     {
+      "n": 1094,
+      "title": "Considers collation mismatch warnings to be errors",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1094",
+      "by": "mbanck-cd",
+      "state": "open"
+     },
+     {
+      "n": 1096,
+      "title": "[Bug] SysV resource exhaustion and DROP DATABASE failure",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1096",
+      "by": "michalszmidtpj",
+      "state": "open"
+     },
+     {
+      "n": 1097,
+      "title": "list tables --without-pkey runs a bad query (JOIN JOIN)",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1097",
+      "by": "laudares",
+      "state": "open"
+     }
+    ]
    }
   },
   {
@@ -317,9 +660,149 @@
     }
    ],
    "releases": [],
+   "lastRelease": {
+    "tag": "v2.2",
+    "url": "https://github.com/hapostgres/pg_auto_failover/releases/tag/v2.2",
+    "date": "2025-04-03"
+   },
    "opened": {
-    "prs": 14,
-    "issues": 5
+    "prs": [
+     {
+      "n": 1195,
+      "title": "Fix node spec file argument parsing for check and apply",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1195",
+      "by": "dupstedt",
+      "state": "open"
+     },
+     {
+      "n": 1196,
+      "title": "Fix health check worker never acknowledging ProcSignalBarrier (DROP DATABASE hang)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1196",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1197,
+      "title": "Postgres 17+ CDC continuity: synchronized_standby_slots, demotion slot cleanup (fixes #1188)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1197",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1198,
+      "title": "Add pg_autoctl restart postgres: safe, maintenance-aware Postgres restart",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1198",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1199,
+      "title": "Fix stale synchronized_standby_slots when a standby catches up after the primary has already converged",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1199",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1200,
+      "title": "Fix residual synchronized_standby_slots race during primary promotion",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1200",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1202,
+      "title": "Fix PGconn leak in pgsql_retry_open_connection",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1202",
+      "by": "ritojoao",
+      "state": "open"
+     },
+     {
+      "n": 1205,
+      "title": "src/bin: fix build warnings with clang -Werror builds",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1205",
+      "by": "xunmi-git",
+      "state": "open"
+     },
+     {
+      "n": 1206,
+      "title": "Run ANALYZE after standby promotion to restore autovacuum baselines",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1206",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1207,
+      "title": "tests: fix race between test_014 and test_015 in test_multi_maintenance",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1207",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1208,
+      "title": "tests: fix flaky multi-alternate series 005 test",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1208",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1209,
+      "title": "pgaftest: fix port-conflict race and SIGHUP flakiness",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1209",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1212,
+      "title": "primary_standby: read control data before the timeline ancestry check",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1212",
+      "by": "quatrecentdouze",
+      "state": "open"
+     },
+     {
+      "n": 1213,
+      "title": "Add a security policy",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1213",
+      "by": "dimitri",
+      "state": "open"
+     }
+    ],
+    "issues": [
+     {
+      "n": 1201,
+      "title": "Any plan for a v2.3 tag with PostgreSQL 18 support?",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1201",
+      "by": "hancci",
+      "state": "open"
+     },
+     {
+      "n": 1203,
+      "title": "PG 19 compatible version",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1203",
+      "by": "devrimgunduz",
+      "state": "open"
+     },
+     {
+      "n": 1204,
+      "title": "Promotion refusal log names the wrong setting",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1204",
+      "by": "Sajish85",
+      "state": "open"
+     },
+     {
+      "n": 1210,
+      "title": "pg_auto_failover will support to PostgreSQL 18",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1210",
+      "by": "veerareddygis",
+      "state": "open"
+     },
+     {
+      "n": 1211,
+      "title": "Standby falsely detects timeline divergence after failover (\"Failed to parse local latest checkpoint LSN \"\"\"), is stopped mid-stream and can be left unable to start",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1211",
+      "by": "meswsakagami",
+      "state": "open"
+     }
+    ]
    }
   },
   {
@@ -329,9 +812,22 @@
    "closed": [],
    "issues": [],
    "releases": [],
+   "lastRelease": {
+    "tag": "v1.20",
+    "url": "https://github.com/dimitri/pgextwlist/releases/tag/v1.20",
+    "date": "2026-07-08"
+   },
    "opened": {
-    "prs": 1,
-    "issues": 0
+    "prs": [
+     {
+      "n": 60,
+      "title": "Add a security policy",
+      "url": "https://github.com/dimitri/pgextwlist/pull/60",
+      "by": "dimitri",
+      "state": "open"
+     }
+    ],
+    "issues": []
    }
   }
  ]

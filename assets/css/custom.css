@@ -687,6 +687,8 @@ body.oss .ledger-tiles > div { display: flex; flex-direction: column-reverse; ga
 body.oss .ledger-tiles > div:first-child { border-left: 0; padding-left: 0; }
 body.oss .ledger-tiles dt { font: 700 11.5px 'Lato', sans-serif; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-soft); }
 body.oss .ledger-tiles dd { margin: 0; font: 500 42px/1 'Bookman', Georgia, serif; color: var(--plum); font-variant-numeric: tabular-nums; }
+body.oss .ledger-pulse { margin: 8px 0 4px; font: 400 15px/1.5 'Lato', sans-serif; color: var(--ink-soft); }
+body.oss .ledger-pulse b, body.oss .quiet-count b { font: 500 17px 'Bookman', Georgia, serif; color: var(--plum); }
 body.oss .ledger-jump { font: 400 14px 'Lato', sans-serif; color: var(--ink-soft); margin: 0 0 6px; }
 body.oss .ledger-jump a { margin-left: 12px; font-weight: 700; color: var(--sky); text-decoration: none; }
 body.oss .ledger-project { margin-top: 46px; scroll-margin-top: 20px; }
@@ -698,6 +700,7 @@ body.oss .ledger-project h4 { display: flex; align-items: center; gap: 9px; marg
 body.oss .ledger-project h4::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--plum); }
 body.oss .ledger-project h4.ledger-issue::before { background: var(--sky); }
 body.oss .ledger-project h4.ledger-closed::before { background: transparent; border: 2px solid var(--ink-soft); box-sizing: border-box; }
+body.oss .ledger-project h4.ledger-open::before { background: transparent; border: 2px solid var(--sky); box-sizing: border-box; }
 body.oss .ledger-project h4 span { font-weight: 400; letter-spacing: 0; color: var(--ink-soft); }
 body.oss .ledger-list { list-style: none; margin: 0; padding: 0; }
 body.oss .ledger-list li { display: grid; grid-template-columns: 4.4rem 1fr auto; gap: 0 12px; align-items: baseline; padding: 7px 6px; border-bottom: 1px solid var(--rule); font: 400 15px/1.45 'Lato', sans-serif; }
@@ -716,3 +719,5 @@ body.oss .ledger-note { margin-top: 36px; font: 400 13.5px/1.55 'Lato', sans-ser
   body.oss .ledger-list li { grid-template-columns: 3.8rem 1fr; }
   body.oss .ledger-by { grid-column: 2; text-align: left; }
 }
+body.oss .ledger-quiet .quiet-count { margin: 16px 0 0; font: 400 16px/1.55 'Lato', sans-serif; max-width: 62ch; }
+body.oss .ledger-quiet .quiet-why { margin: 22px 0 0; padding-left: 14px; border-left: 3px solid var(--gold-soft); font: 400 15.5px/1.6 'Lato', sans-serif; color: var(--ink); max-width: 62ch; }

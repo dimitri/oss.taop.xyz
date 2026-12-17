@@ -1,14 +1,19 @@
 {{- /* The complete record of a quarter: every pull request and issue closed,
        each one a link. Data comes from scripts/letter-data.py, which writes
-       data/letters/<letter file name>.json. */ -}}
+       data/letters/<letter file name>.json. A project where nothing closed
+       gets a "quiet quarter" panel instead: what the community opened, what
+       is waiting, and why one maintainer cannot cover four projects at once. */ -}}
 {{- $d := index hugo.Data.letters .Page.File.ContentBaseName -}}
 {{- if $d -}}
-{{- $merged := 0 -}}{{- $issues := 0 -}}{{- $closed := 0 -}}{{- $releases := 0 -}}
+{{- $merged := 0 -}}{{- $issues := 0 -}}{{- $releases := 0 -}}{{- $comPRs := 0 -}}{{- $comIssues := 0 -}}
+{{- $active := slice -}}
 {{- range $d.projects -}}
   {{- $merged = add $merged (len .merged) -}}
-  {{- $closed = add $closed (len .closed) -}}
   {{- $issues = add $issues (len .issues) -}}
   {{- $releases = add $releases (len .releases) -}}
+  {{- $comPRs = add $comPRs (len (where .opened.prs "by" "not in" $d.maintainers)) -}}
+  {{- $comIssues = add $comIssues (len (where .opened.issues "by" "not in" $d.maintainers)) -}}
+  {{- if or .merged .closed .issues }}{{ $active = $active | append .name }}{{ end -}}
 {{- end -}}
 <div class="ledger">
   <dl class="ledger-tiles">
@@ -17,10 +22,12 @@
     <div><dt>Outside contributors merged</dt><dd>{{ len $d.contributors }}</dd></div>
     <div><dt>Releases</dt><dd>{{ $releases }}</dd></div>
   </dl>
+  <p class="ledger-pulse">The community opened <b>{{ $comPRs }}</b> pull requests and <b>{{ $comIssues }}</b> issues across the four projects this quarter.</p>
   <p class="ledger-jump">Jump to:
-    {{- range $d.projects }}{{ if or .merged .closed .issues }} <a href="#ledger-{{ .name }}">{{ .name }}</a>{{ end }}{{ end }}
+    {{- range $d.projects }} <a href="#ledger-{{ .name }}">{{ .name }}</a>{{ end }}
   </p>
   {{- range $d.projects }}
+  {{- $p := . }}
   {{- if or .merged .closed .issues }}
   <section class="ledger-project" id="ledger-{{ .name }}">
     <header>
@@ -43,7 +50,7 @@
       {{- range . }}
       <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a><span class="ledger-by">
         {{- if not (in $d.maintainers .by) }}reported by <a href="https://github.com/{{ .by }}">@{{ .by }}</a>{{ end }}
-        {{- with .fixedBy }}fixed by{{ range $i, $r := . }}{{ if $i }},{{ end }} <a href="{{ $r.url }}">#{{ $r.n }}</a>{{ end }}{{ end }}</span></li>
+        {{- with .fixedBy }} fixed by{{ range $i, $r := . }}{{ if $i }},{{ end }} <a href="{{ $r.url }}">#{{ $r.n }}</a>{{ end }}{{ end }}</span></li>
       {{- end }}
     </ul>
     {{- end }}
@@ -55,6 +62,41 @@
       {{- end }}
     </ul>
     {{- end }}
+  </section>
+  {{- else }}
+  {{- $prs := where .opened.prs "by" "not in" $d.maintainers }}
+  {{- $iss := where .opened.issues "by" "not in" $d.maintainers }}
+  {{- $waitPRs := where $prs "state" "open" }}
+  {{- $waitIss := where $iss "state" "open" }}
+  {{- $people := slice }}{{ range (append $prs $iss) }}{{ $people = $people | append .by }}{{ end }}
+  <section class="ledger-project ledger-quiet" id="ledger-{{ .name }}">
+    <header>
+      <h3>{{ .name }}</h3>
+      <p>a quiet quarter on my side, not on the project&rsquo;s
+        {{- with .lastRelease }} &middot; last release <a href="{{ .url }}">{{ .tag }}</a>, {{ .date }}{{ end }}</p>
+    </header>
+    {{- if or $prs $iss }}
+    <p class="quiet-count">The community opened <b>{{ len $prs }}</b> pull {{ if eq (len $prs) 1 }}request{{ else }}requests{{ end }} and <b>{{ len $iss }}</b> {{ if eq (len $iss) 1 }}issue{{ else }}issues{{ end }}, from <b>{{ len ($people | uniq) }}</b> {{ if eq (len ($people | uniq)) 1 }}person{{ else }}people{{ end }}. {{ add (len $waitPRs) (len $waitIss) }} of them {{ if eq (add (len $waitPRs) (len $waitIss)) 1 }}is{{ else }}are{{ end }} waiting for a first look.</p>
+    {{- with $waitPRs }}
+    <h4 class="ledger-open">Pull requests waiting <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a><span class="ledger-by">thanks <a href="https://github.com/{{ .by }}">@{{ .by }}</a></span></li>
+      {{- end }}
+    </ul>
+    {{- end }}
+    {{- with $waitIss }}
+    <h4 class="ledger-open">Issues waiting <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a><span class="ledger-by">reported by <a href="https://github.com/{{ .by }}">@{{ .by }}</a></span></li>
+      {{- end }}
+    </ul>
+    {{- end }}
+    {{- else }}
+    <p class="quiet-count">No new issues or pull requests were opened this quarter.</p>
+    {{- end }}
+    <p class="quiet-why">One maintainer cannot work on four projects at the same time. This quarter my time went to {{ delimit $active ", " " and " }}. Funding is what lets every project get its turn.</p>
   </section>
   {{- end }}
   {{- end }}

@@ -24,10 +24,13 @@ def gh(*args):
     return json.loads(out)
 
 
-def count(kind, repo, field, start, end):
+def opened(kind, repo, start, end):
+    """Items opened in the period, with where they stand today."""
     cmd = "pr" if kind == "pr" else "issue"
-    return len(gh(cmd, "list", "-R", repo, "--state", "all", "--search",
-                  f"{field}:{start}..{end}", "-L", "500", "--json", "number"))
+    items = gh(cmd, "list", "-R", repo, "--state", "all", "--search", f"created:{start}..{end}",
+               "-L", "500", "--json", "number,title,author,url,state")
+    return [{"n": i["number"], "title": i["title"], "url": i["url"], "by": i["author"]["login"],
+             "state": i["state"].lower()} for i in sorted(items, key=lambda i: i["number"])]
 
 
 def main(slug, start, end):
@@ -52,10 +55,13 @@ def main(slug, start, end):
         rel = gh("api", f"repos/{repo}/releases")
         releases = [{"tag": r["tag_name"], "url": r["html_url"], "date": r["published_at"][:10]}
                     for r in rel if start <= r["published_at"][:10] <= end]
+        latest = ({"tag": rel[0]["tag_name"], "url": rel[0]["html_url"], "date": rel[0]["published_at"][:10]}
+                  if rel else None)
         projects.append({"name": name, "repo": repo, "merged": merged, "closed": closed,
                          "issues": resolved, "releases": releases,
-                         "opened": {"prs": count("pr", repo, "created", start, end),
-                                    "issues": count("issue", repo, "created", start, end)}})
+                         "lastRelease": latest,
+                         "opened": {"prs": opened("pr", repo, start, end),
+                                    "issues": opened("issue", repo, start, end)}})
     data = {"from": start, "to": end, "maintainers": sorted(MAINTAINERS),
             "contributors": sorted(contributors, key=str.lower), "projects": projects}
     out = pathlib.Path(__file__).resolve().parent.parent / "data" / "letters" / f"{slug}.json"
