@@ -706,8 +706,9 @@ body.oss .ledger-list { list-style: none; margin: 0; padding: 0; }
 body.oss .ledger-list li { display: grid; grid-template-columns: 4.4rem 1fr auto; gap: 0 12px; align-items: baseline; padding: 7px 6px; border-bottom: 1px solid var(--rule); font: 400 15px/1.45 'Lato', sans-serif; }
 body.oss .ledger-list li:hover { background: rgba(55, 38, 73, .04); }
 body.oss .ledger-n { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--sky); text-decoration: none; }
-body.oss .ledger-t { color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }
-body.oss .ledger-t:hover { color: var(--plum); text-decoration: underline; }
+body.oss .ledger-t { color: var(--ink); text-decoration: underline; text-decoration-color: var(--sky); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+body.oss .ledger-t:hover { color: var(--sky); text-decoration-thickness: 2px; }
+body.oss .ledger-n:hover { text-decoration: underline; }
 body.oss .ledger-by { font-size: 13px; color: var(--ink-soft); text-align: right; }
 body.oss .ledger-by a { color: var(--sky); }
 body.oss .ledger-note { margin-top: 36px; font: 400 13.5px/1.55 'Lato', sans-serif; color: var(--ink-soft); }
@@ -721,3 +722,9 @@ body.oss .ledger-note { margin-top: 36px; font: 400 13.5px/1.55 'Lato', sans-ser
 }
 body.oss .ledger-quiet .quiet-count { margin: 16px 0 0; font: 400 16px/1.55 'Lato', sans-serif; max-width: 62ch; }
 body.oss .ledger-quiet .quiet-why { margin: 22px 0 0; padding-left: 14px; border-left: 3px solid var(--gold-soft); font: 400 15.5px/1.6 'Lato', sans-serif; color: var(--ink); max-width: 62ch; }
+body.oss .letter-body a { color: var(--sky); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+body.oss .letter-body a:hover { color: var(--plum); }
+body.oss .letter-body .ledger a.ledger-t { color: var(--ink); }
+body.oss .letter-body .ledger a.ledger-t:hover { color: var(--sky); }
+body.oss .letter-body .ledger a.ledger-n { text-decoration: none; }
+body.oss .letter-body .ledger-jump a { text-decoration: none; }
