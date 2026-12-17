@@ -658,10 +658,10 @@ body.oss .evidence-table tbody th { font: 500 16px 'Bookman', Georgia, serif; co
 body.oss .evidence-table td:nth-child(n+3), body.oss .evidence-table thead th:nth-child(n+3) { font-variant-numeric: tabular-nums; }
 body.oss .evidence-table .evidence-after td { color: var(--ink); font-weight: 700; }
 
-body.oss .letter-body { max-width: 940px; font: 400 16px/1.7 'Lato', sans-serif; color: var(--ink); }
-body.oss .letter-body > p, body.oss .letter-body > ul, body.oss .letter-body > ol, body.oss .letter-body > h2 { max-width: 720px; }
-body.oss .letter-body h2 { font: 500 22px 'Bookman', Georgia, serif; color: var(--plum); margin: 32px 0 6px; }
-body.oss .letter-body p { margin: 0 0 14px; }
+body.oss .letter-body { max-width: 940px; font: 400 17px/1.75 'Lato', sans-serif; color: var(--ink); }
+body.oss .letter-body > p, body.oss .letter-body > ul, body.oss .letter-body > ol, body.oss .letter-body > h2, body.oss .letter-body > .pstats { max-width: 740px; }
+body.oss .letter-body h2 { font: 500 27px/1.25 'Bookman', Georgia, serif; color: var(--plum); margin: 56px 0 8px; padding-top: 22px; border-top: 1px solid var(--rule); }
+body.oss .letter-body p { margin: 0 0 16px; }
 
 /* ---- The letters index: one row per quarter. */
 body.oss .letters-index { list-style: none; margin: 28px 0 0; padding: 0; border-bottom: 1px solid var(--rule); }
@@ -735,4 +735,15 @@ body.oss .backlog-table tbody th { font: 500 16px 'Bookman', Georgia, serif; }
 body.oss .backlog-table tbody th a { text-decoration: none; color: var(--plum); }
 body.oss .backlog-table .total th, body.oss .backlog-table .total td { border-top: 2px solid var(--plum); font-weight: 700; }
 @media (max-width: 720px) { body.oss .backlog-table { font-size: 13px; } body.oss .backlog-table th, body.oss .backlog-table td { padding: 8px 6px; } }
+
+/* ---- Letter prose: lists, code, and the one-line stats under each project. */
+body.oss .letter-body > ul { list-style: none; margin: 14px 0 22px; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+body.oss .letter-body > ul > li { position: relative; padding-left: 22px; margin: 0; }
+body.oss .letter-body > ul > li::before { content: ""; position: absolute; left: 2px; top: .78em; width: 8px; height: 8px; border-radius: 50%; background: var(--sky); }
+body.oss .letter-body > ul > li > strong:first-child { color: var(--plum); }
+body.oss .letter-body code { font: 500 .86em ui-monospace, 'SF Mono', Menlo, monospace; background: rgba(55, 38, 73, .07); padding: 1px 6px; border-radius: 3px; }
+body.oss .letter-body .ledger code { background: none; padding: 0; }
+body.oss .pstats { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 0 18px; font: 400 14px 'Lato', sans-serif; color: var(--ink-soft); }
+body.oss .pstats b { font: 500 19px 'Bookman', Georgia, serif; color: var(--plum); margin-right: 5px; font-variant-numeric: tabular-nums; }
+body.oss .pstats .pstats-quiet { font-weight: 700; color: var(--gold); letter-spacing: .02em; }
 
