@@ -127,7 +127,7 @@ description: "What membership buys, what it does not, and the process behind it:
           <i class="fa-solid fa-layer-group"></i>
           <div>
             <h3>Supported versions</h3>
-            <p><strong>[TO CONFIRM]</strong> Fixes land on the latest release series and on main. Older series are fixed only when a Release Sponsor funds the backport.</p>
+            <p>Only the current release and the development branch are supported. Fixes, security fixes included, land there; to get one, upgrade to the current release.</p>
           </div>
         </div>
       </div>
@@ -140,7 +140,7 @@ description: "What membership buys, what it does not, and the process behind it:
     <div class="content">
       <h2 class="h-lead"><i class="fa-solid fa-shield-halved section-icon"></i>Security</h2>
       <p class="subtitle">One process, the same for every user</p>
-      <p>Each repository has a security policy that says how to report a vulnerability privately, which versions are supported, and what to expect. Reports are acknowledged within 7 days and a fix or documented mitigation is aimed for within 90 days, both as targets, and I tell reporters when I need longer. Disclosure is coordinated, fixes ship with a public advisory, and reporters are credited. Funded tiers do not change any of this.</p>
+      <p>Each repository has a security policy that says how to report a vulnerability privately, which versions are supported, and what to expect. Reports are acknowledged within 10 business days, assessed within 4 weeks, and closed within 6 months with a fix and a public advisory. These are targets for a single-maintainer project, and I tell reporters when I expect to miss one. Disclosure is coordinated and reporters are credited. Funding does not change any of this: security reports come before any other work.</p>
     </div>
   </div>
 </section>
