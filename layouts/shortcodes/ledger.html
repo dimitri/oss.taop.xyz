@@ -1,0 +1,63 @@
+{{- /* The complete record of a quarter: every pull request and issue closed,
+       each one a link. Data comes from scripts/letter-data.py, which writes
+       data/letters/<letter file name>.json. */ -}}
+{{- $d := index hugo.Data.letters .Page.File.ContentBaseName -}}
+{{- if $d -}}
+{{- $merged := 0 -}}{{- $issues := 0 -}}{{- $closed := 0 -}}{{- $releases := 0 -}}
+{{- range $d.projects -}}
+  {{- $merged = add $merged (len .merged) -}}
+  {{- $closed = add $closed (len .closed) -}}
+  {{- $issues = add $issues (len .issues) -}}
+  {{- $releases = add $releases (len .releases) -}}
+{{- end -}}
+<div class="ledger">
+  <dl class="ledger-tiles">
+    <div><dt>Pull requests merged</dt><dd>{{ $merged }}</dd></div>
+    <div><dt>Issues resolved</dt><dd>{{ $issues }}</dd></div>
+    <div><dt>Outside contributors merged</dt><dd>{{ len $d.contributors }}</dd></div>
+    <div><dt>Releases</dt><dd>{{ $releases }}</dd></div>
+  </dl>
+  <p class="ledger-jump">Jump to:
+    {{- range $d.projects }}{{ if or .merged .closed .issues }} <a href="#ledger-{{ .name }}">{{ .name }}</a>{{ end }}{{ end }}
+  </p>
+  {{- range $d.projects }}
+  {{- if or .merged .closed .issues }}
+  <section class="ledger-project" id="ledger-{{ .name }}">
+    <header>
+      <h3>{{ .name }}</h3>
+      <p>{{ len .merged }} merged &middot; {{ len .issues }} issues resolved
+        {{- with .closed }} &middot; {{ len . }} closed without merging{{ end }}
+        {{- range .releases }} &middot; <a href="{{ .url }}">{{ .tag }} released {{ .date }}</a>{{ end }}</p>
+    </header>
+    {{- with .merged }}
+    <h4 class="ledger-merged">Merged pull requests <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a>{{ if not (in $d.maintainers .by) }}<span class="ledger-by">thanks <a href="https://github.com/{{ .by }}">@{{ .by }}</a></span>{{ end }}</li>
+      {{- end }}
+    </ul>
+    {{- end }}
+    {{- with .issues }}
+    <h4 class="ledger-issue">Issues resolved <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a><span class="ledger-by">
+        {{- if not (in $d.maintainers .by) }}reported by <a href="https://github.com/{{ .by }}">@{{ .by }}</a>{{ end }}
+        {{- with .fixedBy }}fixed by{{ range $i, $r := . }}{{ if $i }},{{ end }} <a href="{{ $r.url }}">#{{ $r.n }}</a>{{ end }}{{ end }}</span></li>
+      {{- end }}
+    </ul>
+    {{- end }}
+    {{- with .closed }}
+    <h4 class="ledger-closed">Closed without merging <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a>{{ if not (in $d.maintainers .by) }}<span class="ledger-by">thanks <a href="https://github.com/{{ .by }}">@{{ .by }}</a></span>{{ end }}</li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  </section>
+  {{- end }}
+  {{- end }}
+  <p class="ledger-note">Built from the GitHub history by <code>scripts/letter-data.py</code>: every pull request and issue closed between {{ $d.from }} and {{ $d.to }} in the four repositories. Nothing is left out because it looks small.</p>
+</div>
+{{- end -}}

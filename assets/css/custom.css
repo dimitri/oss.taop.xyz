@@ -658,10 +658,61 @@ body.oss .evidence-table tbody th { font: 500 16px 'Bookman', Georgia, serif; co
 body.oss .evidence-table td:nth-child(n+3), body.oss .evidence-table thead th:nth-child(n+3) { font-variant-numeric: tabular-nums; }
 body.oss .evidence-table .evidence-after td { color: var(--ink); font-weight: 700; }
 
-body.oss .letters-list { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-direction: column; gap: 22px; }
-body.oss .letters-list li { border-top: 1px solid var(--rule); padding-top: 18px; }
-body.oss .letters-list h2 { font: 500 22px 'Bookman', Georgia, serif; margin: 0 0 4px; }
-body.oss .letters-list time, body.oss .letter-date { font: 400 13px 'Lato', sans-serif; color: var(--ink-soft); }
-body.oss .letter-body { max-width: 720px; font: 400 16px/1.7 'Lato', sans-serif; color: var(--ink); }
+body.oss .letter-body { max-width: 940px; font: 400 16px/1.7 'Lato', sans-serif; color: var(--ink); }
+body.oss .letter-body > p, body.oss .letter-body > ul, body.oss .letter-body > ol, body.oss .letter-body > h2 { max-width: 720px; }
 body.oss .letter-body h2 { font: 500 22px 'Bookman', Georgia, serif; color: var(--plum); margin: 32px 0 6px; }
 body.oss .letter-body p { margin: 0 0 14px; }
+
+/* ---- The letters index: one row per quarter. */
+body.oss .letters-index { list-style: none; margin: 28px 0 0; padding: 0; border-bottom: 1px solid var(--rule); }
+body.oss .letter-row { display: grid; grid-template-columns: 7rem 1fr auto; gap: 8px 28px; align-items: start; padding: 28px 10px; border-top: 1px solid var(--rule); color: var(--ink); text-decoration: none; }
+body.oss .letter-row:hover { background: rgba(55, 38, 73, .045); }
+body.oss .letter-q { font: 500 40px/1 'Bookman', Georgia, serif; color: var(--plum); }
+body.oss .letter-q small { display: block; margin-top: 6px; font: 700 12px 'Lato', sans-serif; letter-spacing: .12em; color: var(--ink-soft); }
+body.oss .letter-main { display: flex; flex-direction: column; gap: 8px; }
+body.oss .letter-main h2 { font: 500 24px/1.25 'Bookman', Georgia, serif; color: var(--plum); margin: 0; }
+body.oss .letter-summary { font: 400 16px/1.55 'Lato', sans-serif; color: var(--ink); max-width: 62ch; }
+body.oss .letter-stats { display: flex; flex-wrap: wrap; gap: 6px 22px; font: 400 14px 'Lato', sans-serif; color: var(--ink-soft); }
+body.oss .letter-stats b { font: 500 18px 'Bookman', Georgia, serif; color: var(--plum); font-variant-numeric: tabular-nums; margin-right: 4px; }
+body.oss .letter-main time { font: 400 13px 'Lato', sans-serif; color: var(--ink-soft); }
+body.oss .letter-go { font: 700 13px 'Lato', sans-serif; letter-spacing: .04em; color: var(--sky); white-space: nowrap; padding-top: 10px; }
+body.oss .letter-body table { width: 100%; max-width: 720px; border-collapse: collapse; margin: 8px 0 18px; font: 400 15px/1.5 'Lato', sans-serif; }
+body.oss .letter-body th, body.oss .letter-body td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--rule); font-variant-numeric: tabular-nums; }
+body.oss .letter-body thead th { font: 700 12px 'Lato', sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+body.oss .letter-body .letter-method { font-size: 14px; color: var(--ink-soft); }
+
+/* ---- The ledger: everything closed in the quarter, each one a link. */
+body.oss .ledger-tiles { display: grid; grid-template-columns: repeat(4, 1fr); margin: 20px 0 10px; border-top: 2px solid var(--plum); border-bottom: 1px solid var(--rule); }
+body.oss .ledger-tiles > div { display: flex; flex-direction: column-reverse; gap: 4px; padding: 16px 18px; border-left: 1px solid var(--rule); }
+body.oss .ledger-tiles > div:first-child { border-left: 0; padding-left: 0; }
+body.oss .ledger-tiles dt { font: 700 11.5px 'Lato', sans-serif; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-soft); }
+body.oss .ledger-tiles dd { margin: 0; font: 500 42px/1 'Bookman', Georgia, serif; color: var(--plum); font-variant-numeric: tabular-nums; }
+body.oss .ledger-jump { font: 400 14px 'Lato', sans-serif; color: var(--ink-soft); margin: 0 0 6px; }
+body.oss .ledger-jump a { margin-left: 12px; font-weight: 700; color: var(--sky); text-decoration: none; }
+body.oss .ledger-project { margin-top: 46px; scroll-margin-top: 20px; }
+body.oss .ledger-project header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; padding-top: 14px; border-top: 1px solid var(--rule); }
+body.oss .ledger-project h3 { font: 500 26px 'Bookman', Georgia, serif; color: var(--plum); margin: 0; }
+body.oss .ledger-project header p { margin: 0; font: 400 14px 'Lato', sans-serif; color: var(--ink-soft); }
+body.oss .ledger-project header a { color: var(--sky); }
+body.oss .ledger-project h4 { display: flex; align-items: center; gap: 9px; margin: 26px 0 6px; font: 700 12px 'Lato', sans-serif; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); }
+body.oss .ledger-project h4::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--plum); }
+body.oss .ledger-project h4.ledger-issue::before { background: var(--sky); }
+body.oss .ledger-project h4.ledger-closed::before { background: transparent; border: 2px solid var(--ink-soft); box-sizing: border-box; }
+body.oss .ledger-project h4 span { font-weight: 400; letter-spacing: 0; color: var(--ink-soft); }
+body.oss .ledger-list { list-style: none; margin: 0; padding: 0; }
+body.oss .ledger-list li { display: grid; grid-template-columns: 4.4rem 1fr auto; gap: 0 12px; align-items: baseline; padding: 7px 6px; border-bottom: 1px solid var(--rule); font: 400 15px/1.45 'Lato', sans-serif; }
+body.oss .ledger-list li:hover { background: rgba(55, 38, 73, .04); }
+body.oss .ledger-n { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--sky); text-decoration: none; }
+body.oss .ledger-t { color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }
+body.oss .ledger-t:hover { color: var(--plum); text-decoration: underline; }
+body.oss .ledger-by { font-size: 13px; color: var(--ink-soft); text-align: right; }
+body.oss .ledger-by a { color: var(--sky); }
+body.oss .ledger-note { margin-top: 36px; font: 400 13.5px/1.55 'Lato', sans-serif; color: var(--ink-soft); }
+@media (max-width: 720px) {
+  body.oss .letter-row { grid-template-columns: 1fr; padding: 22px 6px; }
+  body.oss .letter-q small { display: inline; margin-left: 8px; }
+  body.oss .ledger-tiles { grid-template-columns: repeat(2, 1fr); }
+  body.oss .ledger-tiles > div:nth-child(3) { border-left: 0; padding-left: 0; }
+  body.oss .ledger-list li { grid-template-columns: 3.8rem 1fr; }
+  body.oss .ledger-by { grid-column: 2; text-align: left; }
+}

@@ -3,7 +3,7 @@
 <section class="section section_hero_dark">
   <div class="wrapper">
     <div class="content">
-      <p class="hero-kicker">The quarterly letter</p>
+      <p class="hero-kicker">The quarterly letter{{ with .Params.quarter }} &middot; {{ . }}{{ end }}</p>
       <h1>{{ .Title }}</h1>
       <p class="letter-date">{{ .Date.Format "2 January 2006" }}</p>
     </div>

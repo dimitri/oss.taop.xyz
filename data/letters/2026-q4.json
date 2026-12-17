@@ -1,0 +1,338 @@
+{
+ "from": "2026-10-01",
+ "to": "2026-12-31",
+ "maintainers": [
+  "dimitri"
+ ],
+ "contributors": [
+  "dasofiei",
+  "gliatti",
+  "kbarber",
+  "PaulyFleming"
+ ],
+ "projects": [
+  {
+   "name": "pgloader",
+   "repo": "dimitri/pgloader",
+   "merged": [],
+   "closed": [],
+   "issues": [],
+   "releases": [],
+   "opened": {
+    "prs": 4,
+    "issues": 4
+   }
+  },
+  {
+   "name": "pgcopydb",
+   "repo": "dimitri/pgcopydb",
+   "merged": [
+    {
+     "n": 1045,
+     "title": "tests: make the unit diff psql-version-proof, let follow-wal2json fail",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1045",
+     "by": "dimitri"
+    },
+    {
+     "n": 1057,
+     "title": "Improve Large Objects import (discussion #923)",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1057",
+     "by": "gliatti"
+    },
+    {
+     "n": 1059,
+     "title": "fix: filter ACL and COMMENT entries with their table or index",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1059",
+     "by": "dasofiei"
+    },
+    {
+     "n": 1062,
+     "title": "follow: stop losing the tail of a cutover (keepalive cursor + pipeline flush)",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1062",
+     "by": "dimitri"
+    },
+    {
+     "n": 1064,
+     "title": "feat: replicate DDL over logical decoding as a typed message",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1064",
+     "by": "dimitri"
+    },
+    {
+     "n": 1065,
+     "title": "fix: follow --endpos --current is unreachable for all 3 supported plugins",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1065",
+     "by": "dimitri"
+    },
+    {
+     "n": 1066,
+     "title": "lexer/parser rewrite for the Archive TOC parser",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1066",
+     "by": "dimitri"
+    },
+    {
+     "n": 1067,
+     "title": "fix(list progress): read bytes from s_table_size and open the catalog read-only",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1067",
+     "by": "kbarber"
+    },
+    {
+     "n": 1069,
+     "title": "fix: flush the apply pipeline after every COMMIT, not just at endpos/shutdown",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1069",
+     "by": "dimitri"
+    },
+    {
+     "n": 1070,
+     "title": "Recover pipeline-mode throughput after the apply-flush fix, and fix a data-loss bug found along the way",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1070",
+     "by": "dimitri"
+    },
+    {
+     "n": 1071,
+     "title": "fix: don't hold the CREATE INDEX worker's target connection idle",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1071",
+     "by": "dimitri"
+    },
+    {
+     "n": 1073,
+     "title": "follow: --enable-failover slot, restart failed sub-processes (MaxR/MaxT)",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1073",
+     "by": "dimitri"
+    },
+    {
+     "n": 1074,
+     "title": "follow: make the SQLite spools cheap to read and to commit (throughput x300, latency 62 ms to 1 ms)",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1074",
+     "by": "dimitri"
+    },
+    {
+     "n": 1075,
+     "title": "fix: copy identity sequences owned by partitioned tables",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1075",
+     "by": "PaulyFleming"
+    },
+    {
+     "n": 1076,
+     "title": "CDC: locate a REPLICA IDENTITY FULL row by its primary key",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1076",
+     "by": "dimitri"
+    },
+    {
+     "n": 1077,
+     "title": "follow: report what receive has spooled as flushed, not what apply committed (v0.18 regression)",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1077",
+     "by": "dimitri"
+    },
+    {
+     "n": 1078,
+     "title": "follow: transform and apply a large transaction while receive is still spooling it",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1078",
+     "by": "dimitri"
+    },
+    {
+     "n": 1079,
+     "title": "test: cover TABLE ATTACH and INDEX ATTACH in toc-coverage",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1079",
+     "by": "PaulyFleming"
+    },
+    {
+     "n": 1080,
+     "title": "fix: rebuild multi-host URIs without corrupting the host/port list",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1080",
+     "by": "dimitri"
+    }
+   ],
+   "closed": [
+    {
+     "n": 1043,
+     "title": "tests: pin the pagila clone to the pre-v4 commit (hotfix)",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1043",
+     "by": "ydixken"
+    },
+    {
+     "n": 1051,
+     "title": "follow: stop overwriting replay_lsn with endpos",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1051",
+     "by": "ydixken"
+    },
+    {
+     "n": 1052,
+     "title": "follow: keep keepalives off the apply cursor, and prove the drain before stopping",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1052",
+     "by": "ydixken"
+    },
+    {
+     "n": 1061,
+     "title": "Skip logical decoding messages in transform",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1061",
+     "by": "vgul"
+    },
+    {
+     "n": 1072,
+     "title": "chore: remove pgcopydb restore parse-list",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1072",
+     "by": "dimitri"
+    }
+   ],
+   "issues": [
+    {
+     "n": 1048,
+     "title": "follow: replay_lsn is overwritten with endpos, so it cannot report applied progress",
+     "url": "https://github.com/dimitri/pgcopydb/issues/1048",
+     "by": "ydixken",
+     "fixedBy": [
+      {
+       "n": 1062,
+       "url": "https://github.com/dimitri/pgcopydb/pull/1062"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1049,
+     "title": "follow: apply stops at receive-done, leaving committed transactions below endpos unapplied",
+     "url": "https://github.com/dimitri/pgcopydb/issues/1049",
+     "by": "ydixken",
+     "fixedBy": [
+      {
+       "n": 1062,
+       "url": "https://github.com/dimitri/pgcopydb/pull/1062"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1050,
+     "title": "follow: a KEEPALIVE past endpos moves the apply cursor, making unapplied commits permanently unreachable",
+     "url": "https://github.com/dimitri/pgcopydb/issues/1050",
+     "by": "ydixken",
+     "fixedBy": [
+      {
+       "n": 1062,
+       "url": "https://github.com/dimitri/pgcopydb/pull/1062"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1060,
+     "title": "follow: logical decoding messages (wal2json \"M\") stop apply; on main follow then reports endpos reached with changes missing",
+     "url": "https://github.com/dimitri/pgcopydb/issues/1060",
+     "by": "vgul",
+     "fixedBy": [
+      {
+       "n": 1064,
+       "url": "https://github.com/dimitri/pgcopydb/pull/1064"
+      }
+     ],
+     "reason": "COMPLETED"
+    }
+   ],
+   "releases": [],
+   "opened": {
+    "prs": 28,
+    "issues": 11
+   }
+  },
+  {
+   "name": "pg_auto_failover",
+   "repo": "hapostgres/pg_auto_failover",
+   "merged": [
+    {
+     "n": 1196,
+     "title": "Fix health check worker never acknowledging ProcSignalBarrier (DROP DATABASE hang)",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1196",
+     "by": "dimitri"
+    },
+    {
+     "n": 1197,
+     "title": "Postgres 17+ CDC continuity: synchronized_standby_slots, demotion slot cleanup (fixes #1188)",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1197",
+     "by": "dimitri"
+    },
+    {
+     "n": 1198,
+     "title": "Add pg_autoctl restart postgres: safe, maintenance-aware Postgres restart",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1198",
+     "by": "dimitri"
+    },
+    {
+     "n": 1199,
+     "title": "Fix stale synchronized_standby_slots when a standby catches up after the primary has already converged",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1199",
+     "by": "dimitri"
+    },
+    {
+     "n": 1200,
+     "title": "Fix residual synchronized_standby_slots race during primary promotion",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1200",
+     "by": "dimitri"
+    },
+    {
+     "n": 1206,
+     "title": "Run ANALYZE after standby promotion to restore autovacuum baselines",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1206",
+     "by": "dimitri"
+    },
+    {
+     "n": 1207,
+     "title": "tests: fix race between test_014 and test_015 in test_multi_maintenance",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1207",
+     "by": "dimitri"
+    },
+    {
+     "n": 1208,
+     "title": "tests: fix flaky multi-alternate series 005 test",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1208",
+     "by": "dimitri"
+    },
+    {
+     "n": 1209,
+     "title": "pgaftest: fix port-conflict race and SIGHUP flakiness",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1209",
+     "by": "dimitri"
+    }
+   ],
+   "closed": [
+    {
+     "n": 1110,
+     "title": "Fix Docker tutorial build failing on fresh clone",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1110",
+     "by": "jhf"
+    }
+   ],
+   "issues": [
+    {
+     "n": 1188,
+     "title": "Demotion can leave stale failover slots behind, permanently blocking the slot sync worker on the new standby",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1188",
+     "by": "walminded",
+     "fixedBy": [
+      {
+       "n": 1197,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1197"
+      }
+     ],
+     "reason": "COMPLETED"
+    }
+   ],
+   "releases": [],
+   "opened": {
+    "prs": 14,
+    "issues": 5
+   }
+  },
+  {
+   "name": "pgextwlist",
+   "repo": "dimitri/pgextwlist",
+   "merged": [],
+   "closed": [],
+   "issues": [],
+   "releases": [],
+   "opened": {
+    "prs": 1,
+    "issues": 0
+   }
+  }
+ ]
+}
