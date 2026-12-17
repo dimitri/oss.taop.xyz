@@ -1,17 +1,17 @@
 ---
-title: "pgcopydb Maintenance and Priority Support"
+title: "pgcopydb Funded Maintenance"
 slug: pgcopydb
 type: project-page
-description: "Funded maintenance for pgcopydb, the PostgreSQL-to-PostgreSQL copy and major-version upgrade tool — priority issue handling, triage targets, and quarterly releases."
+description: "Funded maintenance for pgcopydb, the PostgreSQL-to-PostgreSQL copy and major-version upgrade tool — a first assessment within a week, and a quarterly release cadence that funding makes possible."
 ---
 
 <section class="section section_hero_dark">
   <div class="wrapper">
     <div class="content">
       <p class="hero-kicker">Funded upstream maintenance</p>
-      <h1>pgcopydb Maintenance and Priority Support</h1>
+      <h1>pgcopydb Funded Maintenance</h1>
       <p class="subtitle">PostgreSQL major-version upgrades and provider moves, with a cutover window you choose</p>
-      <p>pgcopydb copies a PostgreSQL database to a target server using logical replication and parallel workers, while the source stays online. It is the practical path for a major-version upgrade or a cross-cloud move where pg_dump downtime is unacceptable &mdash; and it is what Azure Database for PostgreSQL&rsquo;s official Migration Service runs on.</p>
+      <p>pgcopydb copies a PostgreSQL database to a target server using logical replication and parallel workers, while the source stays online. It is the practical path for a major-version upgrade or a cross-cloud move where pg_dump downtime is unacceptable &mdash; and it is what Azure Database for PostgreSQL&rsquo;s official Migration Service runs on. Beyond one-shot copies, <code>--follow</code> streams ongoing changes (change data capture), DDL included, so a target stays in sync until cutover or as a continuous replication pipeline.</p>
       <div class="hero-proof">
         <span><b>1,531</b>GitHub stars</span>
         <span><b>90k+</b>databases migrated inside Azure</span>
@@ -104,11 +104,12 @@ description: "Funded maintenance for pgcopydb, the PostgreSQL-to-PostgreSQL copy
   <div class="wrapper">
     <div class="content">
       <h2>Fund pgcopydb Maintenance</h2>
-      <p class="subtitle">Keep your upgrade path supported</p>
-      <p>Microsoft, PlanetScale, Neon, Timescale and Meltwater all run pgcopydb in production. If your major-version upgrade or provider migration depends on it, funding its maintenance buys a defined response time on the bug you hit during the cutover window &mdash; the one moment when waiting is most expensive.</p>
-      <p>Work is prioritized through one queue across all four projects,
-      triaged against your tier&rsquo;s triage target, and shipped in quarterly
-      releases &mdash; upstream, open source, for everyone.</p>
+      <p class="subtitle">Keep your upgrade path maintained</p>
+      <p>Microsoft, PlanetScale, Neon, Timescale and Meltwater all run pgcopydb in production. If your major-version upgrade, provider migration or CDC pipeline depends on it, funding its maintenance buys a first assessment within a week on the bug you hit during the cutover window &mdash; the one moment when waiting is most expensive.</p>
+      <p>Work goes through one queue across all four projects: funded tiers
+      get a written first assessment within 5 business days (a target, not a
+      guarantee), and releases target a quarterly cadence that funding makes
+      possible &mdash; upstream, open source, for everyone.</p>
       <div class="buttons">
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>
         <a href="/roadmap/#pgcopydb" class="btn btn-secondary">See This Project&rsquo;s Backlog</a>

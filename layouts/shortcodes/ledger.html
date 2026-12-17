@@ -1,0 +1,119 @@
+{{- /* The complete record of a quarter: every pull request and issue closed,
+       each one a link. Data comes from scripts/letter-data.py, which writes
+       data/letters/<letter file name>.json. A project where nothing closed
+       gets a "quiet quarter" panel instead: what the community opened, what
+       is waiting, and why: no maintenance time without funding. */ -}}
+{{- $d := index hugo.Data.letters .Page.File.ContentBaseName -}}
+{{- if $d -}}
+{{- $merged := 0 -}}{{- $issues := 0 -}}{{- $releases := 0 -}}{{- $comPRs := 0 -}}{{- $comIssues := 0 -}}
+{{- $active := slice -}}
+{{- range $d.projects -}}
+  {{- $merged = add $merged (len .merged) -}}
+  {{- $issues = add $issues (len .issues) -}}
+  {{- $releases = add $releases (len .releases) -}}
+  {{- $comPRs = add $comPRs (len (where .opened.prs "by" "not in" $d.maintainers)) -}}
+  {{- $comIssues = add $comIssues (len (where .opened.issues "by" "not in" $d.maintainers)) -}}
+  {{- if or .merged .closed .issues }}{{ $active = $active | append .name }}{{ end -}}
+{{- end -}}
+<div class="ledger">
+  <dl class="ledger-tiles">
+    <div><dt>Pull requests merged</dt><dd>{{ $merged }}</dd></div>
+    <div><dt>Issues resolved</dt><dd>{{ $issues }}</dd></div>
+    <div><dt>Outside contributors merged</dt><dd>{{ len $d.contributors }}</dd></div>
+    <div><dt>Releases</dt><dd>{{ $releases }}</dd></div>
+  </dl>
+  <p class="ledger-pulse">The community opened <b>{{ $comPRs }}</b> pull requests and <b>{{ $comIssues }}</b> issues across the four projects this quarter.</p>
+  <h4 class="ledger-backlog-title">Still open at the end of the quarter</h4>
+  <table class="backlog-table">
+    <thead><tr><th>Project</th><th>Open issues</th><th>Open pull requests</th><th>Waiting for a first reply</th><th>Open, change over the quarter</th></tr></thead>
+    <tbody>
+    {{- $oi := 0 }}{{ $op := 0 }}{{ $wi := 0 }}{{ $d0 := 0 }}
+    {{- range $d.projects }}
+    {{- $b := .backlog }}
+      {{- $oi = add $oi $b.end.issues }}{{ $op = add $op $b.end.prs }}{{ $wi = add $wi (add $b.end.waitingIssues $b.end.waitingPRs) }}
+      {{- $delta := sub (add $b.end.issues $b.end.prs) (add $b.start.issues $b.start.prs) }}{{ $d0 = add $d0 $delta }}
+      <tr><th scope="row"><a href="#ledger-{{ .name }}">{{ .name }}</a></th><td>{{ $b.end.issues }}</td><td>{{ $b.end.prs }}</td><td>{{ add $b.end.waitingIssues $b.end.waitingPRs }}</td><td class="delta">{{ printf "%+d" (int $delta) }}</td></tr>
+    {{- end }}
+      <tr class="total"><th scope="row">All four</th><td>{{ $oi }}</td><td>{{ $op }}</td><td>{{ $wi }}</td><td class="delta">{{ printf "%+d" (int $d0) }}</td></tr>
+    </tbody>
+  </table>
+  <p class="ledger-note">As of {{ (index $d.projects 0).backlog.asOf }}. Waiting means an outside contributor&rsquo;s issue or pull request that has no comment or review from a maintainer yet. My own pull requests are open items but never waiting.</p>
+  <p class="ledger-jump">Jump to:
+    {{- range $d.projects }} <a href="#ledger-{{ .name }}">{{ .name }}</a>{{ end }}
+  </p>
+  {{- range $d.projects }}
+  {{- $p := . }}
+  {{- if or .merged .closed .issues }}
+  <section class="ledger-project" id="ledger-{{ .name }}">
+    <header>
+      <h3>{{ .name }}</h3>
+      <p>{{ len .merged }} merged &middot; {{ len .issues }} issues resolved
+        {{- with .closed }} &middot; {{ len . }} closed without merging{{ end }}
+        {{- range .releases }} &middot; <a href="{{ .url }}">{{ .tag }} released {{ .date }}</a>{{ end }}</p>
+    </header>
+    {{- with .merged }}
+    <h4 class="ledger-merged">Merged pull requests <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a>{{ if not (in $d.maintainers .by) }}<span class="ledger-by">thanks <a href="https://github.com/{{ .by }}">@{{ .by }}</a></span>{{ end }}</li>
+      {{- end }}
+    </ul>
+    {{- end }}
+    {{- with .issues }}
+    <h4 class="ledger-issue">Issues resolved <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a><span class="ledger-by">
+        {{- if not (in $d.maintainers .by) }}reported by <a href="https://github.com/{{ .by }}">@{{ .by }}</a>{{ end }}
+        {{- with .fixedBy }} fixed by{{ range $i, $r := . }}{{ if $i }},{{ end }} <a href="{{ $r.url }}">#{{ $r.n }}</a>{{ end }}{{ end }}</span></li>
+      {{- end }}
+    </ul>
+    {{- end }}
+    {{- with .closed }}
+    <h4 class="ledger-closed">Closed without merging <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a>{{ if not (in $d.maintainers .by) }}<span class="ledger-by">thanks <a href="https://github.com/{{ .by }}">@{{ .by }}</a></span>{{ end }}</li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  </section>
+  {{- else }}
+  {{- $prs := where .opened.prs "by" "not in" $d.maintainers }}
+  {{- $iss := where .opened.issues "by" "not in" $d.maintainers }}
+  {{- $waitPRs := where $prs "state" "open" }}
+  {{- $waitIss := where $iss "state" "open" }}
+  {{- $people := slice }}{{ range (append $prs $iss) }}{{ $people = $people | append .by }}{{ end }}
+  <section class="ledger-project ledger-quiet" id="ledger-{{ .name }}">
+    <header>
+      <h3>{{ .name }}</h3>
+      <p>no maintenance time this quarter{{- with .lastRelease }} &middot; last release <a href="{{ .url }}">{{ .tag }}</a>, {{ .date }}{{ end }}</p>
+    </header>
+    {{- if or $prs $iss }}
+    <p class="quiet-count">This quarter&rsquo;s maintenance time went to {{ delimit $active ", " " and " }}. Nothing was closed in {{ .name }}, and the community kept coming: <b>{{ len $prs }}</b> pull {{ if eq (len $prs) 1 }}request{{ else }}requests{{ end }} and <b>{{ len $iss }}</b> {{ if eq (len $iss) 1 }}issue{{ else }}issues{{ end }}, from <b>{{ len ($people | uniq) }}</b> {{ if eq (len ($people | uniq)) 1 }}person{{ else }}people{{ end }}. {{ add (len $waitPRs) (len $waitIss) }} {{ if eq (add (len $waitPRs) (len $waitIss)) 1 }}is{{ else }}are{{ end }} still waiting for a first look.</p>
+    {{- with $waitPRs }}
+    <h4 class="ledger-open">Pull requests waiting <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a><span class="ledger-by">thanks <a href="https://github.com/{{ .by }}">@{{ .by }}</a></span></li>
+      {{- end }}
+    </ul>
+    {{- end }}
+    {{- with $waitIss }}
+    <h4 class="ledger-open">Issues waiting <span>{{ len . }}</span></h4>
+    <ul class="ledger-list">
+      {{- range . }}
+      <li><a class="ledger-n" href="{{ .url }}">#{{ .n }}</a><a class="ledger-t" href="{{ .url }}">{{ .title }}</a><span class="ledger-by">reported by <a href="https://github.com/{{ .by }}">@{{ .by }}</a></span></li>
+      {{- end }}
+    </ul>
+    {{- end }}
+    {{- else }}
+    <p class="quiet-count">No maintenance time went to {{ .name }} this quarter, and nothing was reported against it.</p>
+    {{- end }}
+    <p class="quiet-why">This is what an unfunded project looks like. Funding turns it into scheduled time: members get a first assessment within a week, and fixes land in the next release. <a href="/#pricing">Fund {{ .name }}</a>.</p>
+  </section>
+  {{- end }}
+  {{- end }}
+  <p class="ledger-note">Every pull request and issue closed from {{ (time.AsTime $d.from).Format "2 January" }} to {{ (time.AsTime (index $d.projects 0).backlog.asOf).Format "2 January 2006" }} in the four repositories, straight from GitHub.</p>
+</div>
+{{- end -}}

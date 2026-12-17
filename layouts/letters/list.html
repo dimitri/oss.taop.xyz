@@ -1,0 +1,45 @@
+{{ partial "head.html" . }}
+{{ partial "header.html" . }}
+<section class="section section_hero_dark">
+  <div class="wrapper">
+    <div class="content">
+      <p class="hero-kicker">Four times a year</p>
+      <h1>{{ .Title }}</h1>
+      <p class="subtitle">What shipped, what did not, what comes next &mdash; with every issue and pull request linked, and the responsiveness numbers</p>
+      <p>Public, so anyone can judge whether funded maintenance is working. To get each report by email, <a href="https://yesql.fr/en/members/">subscribe on yesql.fr</a>.</p>
+    </div>
+  </div>
+</section>
+<section class="section section_letters">
+  <div class="wrapper">
+    <div class="content">
+      <ol class="letters-index">
+        {{- range .Pages.ByDate.Reverse }}
+        {{- $d := index hugo.Data.letters .File.ContentBaseName }}
+        <li>
+          <a class="letter-row" href="{{ .RelPermalink }}">
+            <span class="letter-q">{{ with .Params.quarter }}{{ index (split . " ") 0 }}<small>{{ index (split . " ") 1 }}</small>{{ end }}</span>
+            <span class="letter-main">
+              <h2>{{ .Title }}</h2>
+              {{- with .Params.summary }}<span class="letter-summary">{{ . }}</span>{{ end }}
+              {{- if $d }}
+              {{- $merged := 0 }}{{ $issues := 0 }}{{ $rel := 0 }}
+              {{- range $d.projects }}{{ $merged = add $merged (len .merged) }}{{ $issues = add $issues (len .issues) }}{{ $rel = add $rel (len .releases) }}{{ end }}
+              <span class="letter-stats">
+                <span><b>{{ $merged }}</b> pull requests merged</span>
+                <span><b>{{ $issues }}</b> issues resolved</span>
+                <span><b>{{ len $d.contributors }}</b> outside contributors</span>
+                <span><b>{{ $rel }}</b> {{ if eq $rel 1 }}release{{ else }}releases{{ end }}</span>
+              </span>
+              {{- end }}
+              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+            </span>
+            <span class="letter-go">Read the report &rarr;</span>
+          </a>
+        </li>
+        {{- end }}
+      </ol>
+    </div>
+  </div>
+</section>
+{{ partial "footer.html" . }}

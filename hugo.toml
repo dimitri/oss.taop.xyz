@@ -9,9 +9,9 @@ publishDir = "docs"
     unsafe = true
 
 [params]
-  description = "Funded maintenance for the PostgreSQL tools you run in production — pgloader, pgcopydb, pg_auto_failover, and pgextwlist. Priority issue handling, published triage targets, quarterly releases."
+  description = "Funded maintenance for the PostgreSQL tools you run in production — pgloader, pgcopydb, pg_auto_failover, and pgextwlist. A first assessment of your issues within a week, a say in the roadmap, and a quarterly release cadence that funding makes possible."
   # The <title> for the home page only. .Site.Title stays short because
   # it is also the suffix on every other page and the og:site_name; the
   # home page is the site's most valuable page and "Open Source Software
   # Maintenance" alone named neither the technology nor the products.
-  home_title = 'PostgreSQL Tool Maintenance and Priority Support'
+  home_title = 'Funded Maintenance for PostgreSQL Tools'

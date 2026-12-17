@@ -1,0 +1,20 @@
+{{ partial "head.html" . }}
+{{ partial "header.html" . }}
+<section class="section section_hero_dark">
+  <div class="wrapper">
+    <div class="content">
+      <p class="hero-kicker">The quarterly report{{ with .Params.quarter }} &middot; {{ . }}{{ end }}</p>
+      <h1>{{ .Title }}</h1>
+      <p class="letter-date">{{ .Date.Format "2 January 2006" }}</p>
+    </div>
+  </div>
+</section>
+<section class="section section_letters">
+  <div class="wrapper">
+    <div class="content letter-body">
+      {{ .Content }}
+      <p><a href="/letters/">&larr; All reports</a> &middot; <a href="/#pricing">Fund the maintenance</a></p>
+    </div>
+  </div>
+</section>
+{{ partial "footer.html" . }}

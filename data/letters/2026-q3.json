@@ -1,0 +1,1866 @@
+{
+ "from": "2026-07-01",
+ "to": "2026-09-30",
+ "maintainers": [
+  "dimitri"
+ ],
+ "contributors": [
+  "jelder",
+  "kbarber",
+  "kobihikri"
+ ],
+ "projects": [
+  {
+   "name": "pgloader",
+   "repo": "dimitri/pgloader",
+   "merged": [
+    {
+     "n": 1753,
+     "title": "feat(mssql): bundle MSAL4J for Azure AD auth; fix encrypt= default (#1611)",
+     "url": "https://github.com/dimitri/pgloader/pull/1753",
+     "by": "dimitri"
+    },
+    {
+     "n": 1755,
+     "title": "feat(mssql): bundle azure-identity for ActiveDirectoryDefault / AzCli / WorkloadIdentity auth",
+     "url": "https://github.com/dimitri/pgloader/pull/1755",
+     "by": "dimitri"
+    },
+    {
+     "n": 1756,
+     "title": "fix(mssql): remove invalid auth modes; suppress azure-identity log noise (#1754 follow-up)",
+     "url": "https://github.com/dimitri/pgloader/pull/1756",
+     "by": "dimitri"
+    },
+    {
+     "n": 1759,
+     "title": "ci: pin sigstore/cosign-installer@main to a full commit SHA",
+     "url": "https://github.com/dimitri/pgloader/pull/1759",
+     "by": "kobihikri"
+    },
+    {
+     "n": 1760,
+     "title": "Add varbinary-to-inet transform for MySQL VARBINARY IP addresses (#1757)",
+     "url": "https://github.com/dimitri/pgloader/pull/1760",
+     "by": "dimitri"
+    },
+    {
+     "n": 1761,
+     "title": "fix(mysql): handle X-prefix in binary transforms; add binary-to-uuid and binary-to-bytea (#1758)",
+     "url": "https://github.com/dimitri/pgloader/pull/1761",
+     "by": "dimitri"
+    },
+    {
+     "n": 1762,
+     "title": "Fix typo in docs",
+     "url": "https://github.com/dimitri/pgloader/pull/1762",
+     "by": "jelder"
+    },
+    {
+     "n": 1776,
+     "title": "fix(v4): MySQL/MSSQL migration bugs found",
+     "url": "https://github.com/dimitri/pgloader/pull/1776",
+     "by": "dimitri"
+    }
+   ],
+   "closed": [],
+   "issues": [
+    {
+     "n": 1754,
+     "title": "Support for more personal authentication modes for Azure SQL",
+     "url": "https://github.com/dimitri/pgloader/issues/1754",
+     "by": "audunsolemdal",
+     "fixedBy": [
+      {
+       "n": 1755,
+       "url": "https://github.com/dimitri/pgloader/pull/1755"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1757,
+     "title": "Lack of transformation of mysql varbinary stored ipv4/ipv6 addresses in pgloader:v4",
+     "url": "https://github.com/dimitri/pgloader/issues/1757",
+     "by": "autowp",
+     "fixedBy": [
+      {
+       "n": 1760,
+       "url": "https://github.com/dimitri/pgloader/pull/1760"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1758,
+     "title": "byte-vector-to-hexstring don't strip leading \"x\"",
+     "url": "https://github.com/dimitri/pgloader/issues/1758",
+     "by": "autowp",
+     "fixedBy": [
+      {
+       "n": 1761,
+       "url": "https://github.com/dimitri/pgloader/pull/1761"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1769,
+     "title": "SQL Server BIGINT IDENTITY columns are not migrated as PostgreSQL sequences",
+     "url": "https://github.com/dimitri/pgloader/issues/1769",
+     "by": "smdabdulrahman",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    }
+   ],
+   "releases": [],
+   "lastRelease": {
+    "tag": "v4-dev",
+    "url": "https://github.com/dimitri/pgloader/releases/tag/v4-dev",
+    "date": "2026-06-20"
+   },
+   "backlog": {
+    "asOf": "2026-09-30",
+    "start": {
+     "issues": 18,
+     "prs": 0,
+     "waitingIssues": 7,
+     "waitingPRs": 0
+    },
+    "end": {
+     "issues": 28,
+     "prs": 3,
+     "waitingIssues": 17,
+     "waitingPRs": 3
+    }
+   },
+   "opened": {
+    "prs": [
+     {
+      "n": 1753,
+      "title": "feat(mssql): bundle MSAL4J for Azure AD auth; fix encrypt= default (#1611)",
+      "url": "https://github.com/dimitri/pgloader/pull/1753",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1755,
+      "title": "feat(mssql): bundle azure-identity for ActiveDirectoryDefault / AzCli / WorkloadIdentity auth",
+      "url": "https://github.com/dimitri/pgloader/pull/1755",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1756,
+      "title": "fix(mssql): remove invalid auth modes; suppress azure-identity log noise (#1754 follow-up)",
+      "url": "https://github.com/dimitri/pgloader/pull/1756",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1759,
+      "title": "ci: pin sigstore/cosign-installer@main to a full commit SHA",
+      "url": "https://github.com/dimitri/pgloader/pull/1759",
+      "by": "kobihikri",
+      "state": "merged"
+     },
+     {
+      "n": 1760,
+      "title": "Add varbinary-to-inet transform for MySQL VARBINARY IP addresses (#1757)",
+      "url": "https://github.com/dimitri/pgloader/pull/1760",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1761,
+      "title": "fix(mysql): handle X-prefix in binary transforms; add binary-to-uuid and binary-to-bytea (#1758)",
+      "url": "https://github.com/dimitri/pgloader/pull/1761",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1762,
+      "title": "Fix typo in docs",
+      "url": "https://github.com/dimitri/pgloader/pull/1762",
+      "by": "jelder",
+      "state": "merged"
+     },
+     {
+      "n": 1763,
+      "title": "Support custom transformation rules in Clojure",
+      "url": "https://github.com/dimitri/pgloader/pull/1763",
+      "by": "markwort",
+      "state": "open"
+     },
+     {
+      "n": 1768,
+      "title": "Fix auto increment",
+      "url": "https://github.com/dimitri/pgloader/pull/1768",
+      "by": "jelder",
+      "state": "open"
+     },
+     {
+      "n": 1775,
+      "title": "Fix Clojure v4 strict load error handling",
+      "url": "https://github.com/dimitri/pgloader/pull/1775",
+      "by": "ThunderRonin",
+      "state": "open"
+     },
+     {
+      "n": 1776,
+      "title": "fix(v4): MySQL/MSSQL migration bugs found",
+      "url": "https://github.com/dimitri/pgloader/pull/1776",
+      "by": "dimitri",
+      "state": "merged"
+     }
+    ],
+    "issues": [
+     {
+      "n": 1754,
+      "title": "Support for more personal authentication modes for Azure SQL",
+      "url": "https://github.com/dimitri/pgloader/issues/1754",
+      "by": "audunsolemdal",
+      "state": "closed"
+     },
+     {
+      "n": 1757,
+      "title": "Lack of transformation of mysql varbinary stored ipv4/ipv6 addresses in pgloader:v4",
+      "url": "https://github.com/dimitri/pgloader/issues/1757",
+      "by": "autowp",
+      "state": "closed"
+     },
+     {
+      "n": 1758,
+      "title": "byte-vector-to-hexstring don't strip leading \"x\"",
+      "url": "https://github.com/dimitri/pgloader/issues/1758",
+      "by": "autowp",
+      "state": "closed"
+     },
+     {
+      "n": 1764,
+      "title": "pgloader v4 not pulling in PGPASSWORD env var",
+      "url": "https://github.com/dimitri/pgloader/issues/1764",
+      "by": "myou11",
+      "state": "open"
+     },
+     {
+      "n": 1765,
+      "title": "Sqlite to postgresql missing \"create no index\" option",
+      "url": "https://github.com/dimitri/pgloader/issues/1765",
+      "by": "AntonVonDelta",
+      "state": "open"
+     },
+     {
+      "n": 1766,
+      "title": "Handling password with special characters",
+      "url": "https://github.com/dimitri/pgloader/issues/1766",
+      "by": "khteh",
+      "state": "open"
+     },
+     {
+      "n": 1767,
+      "title": "Regression in MySQL `auto_increment`",
+      "url": "https://github.com/dimitri/pgloader/issues/1767",
+      "by": "jelder",
+      "state": "open"
+     },
+     {
+      "n": 1769,
+      "title": "SQL Server BIGINT IDENTITY columns are not migrated as PostgreSQL sequences",
+      "url": "https://github.com/dimitri/pgloader/issues/1769",
+      "by": "smdabdulrahman",
+      "state": "closed"
+     },
+     {
+      "n": 1770,
+      "title": "pgloader fails parsing standard Ubuntu /etc/mysql/my.cnf containing !includedir",
+      "url": "https://github.com/dimitri/pgloader/issues/1770",
+      "by": "kgkg",
+      "state": "open"
+     },
+     {
+      "n": 1771,
+      "title": "Docker image of v3 doesn't set the dynamic space size properly",
+      "url": "https://github.com/dimitri/pgloader/issues/1771",
+      "by": "RemiDesgrange",
+      "state": "open"
+     },
+     {
+      "n": 1772,
+      "title": "Regression on pgloader v4: uppercase MySQL column names cause COPY/INDEX failures in data-only mode",
+      "url": "https://github.com/dimitri/pgloader/issues/1772",
+      "by": "beingaryan",
+      "state": "open"
+     },
+     {
+      "n": 1773,
+      "title": "v4: Parser rejects create no indexes and no foreign keys",
+      "url": "https://github.com/dimitri/pgloader/issues/1773",
+      "by": "jmittermueller",
+      "state": "open"
+     },
+     {
+      "n": 1774,
+      "title": "Clojure v4: on error stop can silently commit a partial load",
+      "url": "https://github.com/dimitri/pgloader/issues/1774",
+      "by": "ThunderRonin",
+      "state": "open"
+     },
+     {
+      "n": 1777,
+      "title": "Migrating nextcloud MariaDB 11.8.6 to Postgres 18.6 fails",
+      "url": "https://github.com/dimitri/pgloader/issues/1777",
+      "by": "baloan",
+      "state": "open"
+     }
+    ]
+   }
+  },
+  {
+   "name": "pgcopydb",
+   "repo": "dimitri/pgcopydb",
+   "merged": [
+    {
+     "n": 1026,
+     "title": "Restore role ownership when copying LOBs for PG=>17",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1026",
+     "by": "kbarber"
+    },
+    {
+     "n": 1029,
+     "title": "fix: allow CTID split from standby, skip ANALYZE only (#1028)",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1029",
+     "by": "dimitri"
+    }
+   ],
+   "closed": [
+    {
+     "n": 1032,
+     "title": "Fix/fk partition clone filter",
+     "url": "https://github.com/dimitri/pgcopydb/pull/1032",
+     "by": "DmitriiAn"
+    }
+   ],
+   "issues": [
+    {
+     "n": 1027,
+     "title": "Large object ownership not preserved on PostgreSQL 17+",
+     "url": "https://github.com/dimitri/pgcopydb/issues/1027",
+     "by": "kbarber",
+     "fixedBy": [
+      {
+       "n": 1026,
+       "url": "https://github.com/dimitri/pgcopydb/pull/1026"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1028,
+     "title": "Enable large tables partitioning from standby server",
+     "url": "https://github.com/dimitri/pgcopydb/issues/1028",
+     "by": "annepinson",
+     "fixedBy": [
+      {
+       "n": 1029,
+       "url": "https://github.com/dimitri/pgcopydb/pull/1029"
+      }
+     ],
+     "reason": "COMPLETED"
+    }
+   ],
+   "releases": [],
+   "lastRelease": {
+    "tag": "v0.18",
+    "url": "https://github.com/dimitri/pgcopydb/releases/tag/v0.18",
+    "date": "2026-06-27"
+   },
+   "backlog": {
+    "asOf": "2026-09-30",
+    "start": {
+     "issues": 8,
+     "prs": 7,
+     "waitingIssues": 5,
+     "waitingPRs": 0
+    },
+    "end": {
+     "issues": 22,
+     "prs": 18,
+     "waitingIssues": 19,
+     "waitingPRs": 11
+    }
+   },
+   "opened": {
+    "prs": [
+     {
+      "n": 1029,
+      "title": "fix: allow CTID split from standby, skip ANALYZE only (#1028)",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1029",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1032,
+      "title": "Fix/fk partition clone filter",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1032",
+      "by": "DmitriiAn",
+      "state": "closed"
+     },
+     {
+      "n": 1040,
+      "title": "fix(parsing): support 3-component version strings from distributions (e.g. EnterpriseDB EPAS)",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1040",
+      "by": "jmrenouard",
+      "state": "open"
+     },
+     {
+      "n": 1041,
+      "title": "fix: count table bytes from s_table_size in list progress",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1041",
+      "by": "ydixken",
+      "state": "open"
+     },
+     {
+      "n": 1042,
+      "title": "fix: keep Case 3 filter adoption in memory, never write it back",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1042",
+      "by": "ydixken",
+      "state": "open"
+     },
+     {
+      "n": 1043,
+      "title": "tests: pin the pagila clone to the pre-v4 commit (hotfix)",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1043",
+      "by": "ydixken",
+      "state": "closed"
+     },
+     {
+      "n": 1045,
+      "title": "tests: make the unit diff psql-version-proof, let follow-wal2json fail",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1045",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1047,
+      "title": "compare: exit non-zero when data differs",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1047",
+      "by": "ydixken",
+      "state": "open"
+     },
+     {
+      "n": 1051,
+      "title": "follow: stop overwriting replay_lsn with endpos",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1051",
+      "by": "ydixken",
+      "state": "closed"
+     },
+     {
+      "n": 1052,
+      "title": "follow: keep keepalives off the apply cursor, and prove the drain before stopping",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1052",
+      "by": "ydixken",
+      "state": "closed"
+     },
+     {
+      "n": 1053,
+      "title": "Fix migration fo ALTER TABLE name REPLICA IDENTITY USING INDEX index_name",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1053",
+      "by": "b1zzu",
+      "state": "open"
+     },
+     {
+      "n": 1056,
+      "title": "Dockerfile: Upgrade pg tools version to work with PostgreSQL 17 and 18",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1056",
+      "by": "amadeous",
+      "state": "open"
+     },
+     {
+      "n": 1057,
+      "title": "Improve Large Objects import (discussion #923)",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1057",
+      "by": "gliatti",
+      "state": "merged"
+     },
+     {
+      "n": 1059,
+      "title": "fix: filter ACL and COMMENT entries with their table or index",
+      "url": "https://github.com/dimitri/pgcopydb/pull/1059",
+      "by": "dasofiei",
+      "state": "merged"
+     }
+    ],
+    "issues": [
+     {
+      "n": 1028,
+      "title": "Enable large tables partitioning from standby server",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1028",
+      "by": "annepinson",
+      "state": "closed"
+     },
+     {
+      "n": 1031,
+      "title": "PostgreSQL 19 support",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1031",
+      "by": "devrimgunduz",
+      "state": "open"
+     },
+     {
+      "n": 1033,
+      "title": "v0.18 clone --follow silently discards transactions: KEEPALIVE advances the apply position past not-yet-transformed txns",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1033",
+      "by": "fpoussin-finary",
+      "state": "open"
+     },
+     {
+      "n": 1034,
+      "title": "Pipeline-mode session setup errors are never checked: failed SET session_replication_role turns apply into a silent no-op",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1034",
+      "by": "fpoussin-finary",
+      "state": "open"
+     },
+     {
+      "n": 1035,
+      "title": "stream sentinel get --json reports startpos as endpos",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1035",
+      "by": "fpoussin-finary",
+      "state": "open"
+     },
+     {
+      "n": 1036,
+      "title": "0.18: \"pgcopydb list progress\" fails with \"[SQLite] no such column: bytes\"",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1036",
+      "by": "felix-egli",
+      "state": "open"
+     },
+     {
+      "n": 1037,
+      "title": "Bug: parse_dotted_version_string fails on 3-digit PostgreSQL version strings (e.g., 16.14.0, 18.3.10)",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1037",
+      "by": "jmrenouard",
+      "state": "open"
+     },
+     {
+      "n": 1038,
+      "title": "list progress rewrites the stored filtering of a filtered work dir, breaking concurrent and resumed clone --filters runs",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1038",
+      "by": "ydixken",
+      "state": "open"
+     },
+     {
+      "n": 1039,
+      "title": "Remove unused TIMELINE_HISTORY command from logical replication connection",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1039",
+      "by": "kushazsehgal",
+      "state": "open"
+     },
+     {
+      "n": 1044,
+      "title": "v0.18 CD skips committed transactions when BEGIN and COMMIT order differ",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1044",
+      "by": "Tavh",
+      "state": "open"
+     },
+     {
+      "n": 1046,
+      "title": "compare data exits 0 when the databases differ",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1046",
+      "by": "ydixken",
+      "state": "open"
+     },
+     {
+      "n": 1048,
+      "title": "follow: replay_lsn is overwritten with endpos, so it cannot report applied progress",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1048",
+      "by": "ydixken",
+      "state": "closed"
+     },
+     {
+      "n": 1049,
+      "title": "follow: apply stops at receive-done, leaving committed transactions below endpos unapplied",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1049",
+      "by": "ydixken",
+      "state": "closed"
+     },
+     {
+      "n": 1050,
+      "title": "follow: a KEEPALIVE past endpos moves the apply cursor, making unapplied commits permanently unreachable",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1050",
+      "by": "ydixken",
+      "state": "closed"
+     },
+     {
+      "n": 1054,
+      "title": "CDC receive autocommits each pgoutput column insert",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1054",
+      "by": "ydixken",
+      "state": "open"
+     },
+     {
+      "n": 1055,
+      "title": "Incompatible PostgreSQL client in Docker image",
+      "url": "https://github.com/dimitri/pgcopydb/issues/1055",
+      "by": "amadeous",
+      "state": "open"
+     }
+    ]
+   }
+  },
+  {
+   "name": "pg_auto_failover",
+   "repo": "hapostgres/pg_auto_failover",
+   "merged": [
+    {
+     "n": 1126,
+     "title": "ci: replace ad-hoc linting job with citus/stylechecker:no-py style check",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1126",
+     "by": "dimitri"
+    },
+    {
+     "n": 1127,
+     "title": "fix: three backportable bug fixes in pg_autoctl",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1127",
+     "by": "dimitri"
+    },
+    {
+     "n": 1128,
+     "title": "ci: split build and test into separate jobs, upgrade actions to Node 24",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1128",
+     "by": "dimitri"
+    },
+    {
+     "n": 1129,
+     "title": "remove: delete unmaintained Azure integration",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1129",
+     "by": "dimitri"
+    },
+    {
+     "n": 1130,
+     "title": "refactor: add pg_autoctl inspect and manual sub-command groups",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1130",
+     "by": "dimitri"
+    },
+    {
+     "n": 1131,
+     "title": "feat: pg_autoctl node — declarative node lifecycle from a single ini file",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1131",
+     "by": "dimitri"
+    },
+    {
+     "n": 1133,
+     "title": "fix: hoist intToString() temporaries to avoid dangling strValue pointers",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1133",
+     "by": "dimitri"
+    },
+    {
+     "n": 1134,
+     "title": "tests: migrate from nosetests to pytest",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1134",
+     "by": "dimitri"
+    },
+    {
+     "n": 1135,
+     "title": "pg_autoctl: add commands and options required by the pgaftest runner",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1135",
+     "by": "dimitri"
+    },
+    {
+     "n": 1136,
+     "title": "refactor: extract shared utility sources into src/bin/common/",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1136",
+     "by": "dimitri"
+    },
+    {
+     "n": 1137,
+     "title": "feat: add pgaftest binary, tutorial specs, and CI workflow",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1137",
+     "by": "dimitri"
+    },
+    {
+     "n": 1138,
+     "title": "tests: add pgaftest .pgaf spec suite and CI workflow",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1138",
+     "by": "dimitri"
+    },
+    {
+     "n": 1139,
+     "title": "Fix buffer overflow in parseTimeLineHistory when timeline > 1024",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1139",
+     "by": "dimitri"
+    },
+    {
+     "n": 1140,
+     "title": "fix: resolve compiler warnings on macOS (clang) and Linux",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1140",
+     "by": "dimitri"
+    },
+    {
+     "n": 1141,
+     "title": "monitor: fix NodeIsHealthy and stale struct in NodeActive, add SQL regression test",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1141",
+     "by": "dimitri"
+    },
+    {
+     "n": 1142,
+     "title": "Add pgautofailover.guard_data_loss GUC and pg_autoctl perform failover --allow-data-loss",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1142",
+     "by": "dimitri"
+    },
+    {
+     "n": 1143,
+     "title": "Monitor: detect and recover from fast_forward candidate stuck with all WAL sources unhealthy",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1143",
+     "by": "dimitri"
+    },
+    {
+     "n": 1144,
+     "title": "Add PostgreSQL 17, 18, and 19 support",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1144",
+     "by": "dimitri"
+    },
+    {
+     "n": 1146,
+     "title": "keeper: send node_active reports to monitor during graceful shutdown",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1146",
+     "by": "dimitri"
+    },
+    {
+     "n": 1147,
+     "title": "Fix Postgres readiness race in FSM transitions",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1147",
+     "by": "dimitri"
+    },
+    {
+     "n": 1148,
+     "title": "ci: overhaul CI infrastructure",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1148",
+     "by": "dimitri"
+    },
+    {
+     "n": 1149,
+     "title": "Fix 3-DC split-brain: monitor assigns wait_primary on replication stall (issue #997)",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1149",
+     "by": "dimitri"
+    },
+    {
+     "n": 1150,
+     "title": "pgaftest: DSL/runner improvements + monitor fixes",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1150",
+     "by": "dimitri"
+    },
+    {
+     "n": 1151,
+     "title": "monitor: run pg_regress tests serially via a real schedule file",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1151",
+     "by": "dimitri"
+    },
+    {
+     "n": 1153,
+     "title": "tests: fix 5 unrelated CI flakes in pytest/pgaftest harnesses",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1153",
+     "by": "dimitri"
+    },
+    {
+     "n": 1155,
+     "title": "Route graceful SIGTERM shutdown through maintenance instead of a signal race",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1155",
+     "by": "dimitri"
+    },
+    {
+     "n": 1156,
+     "title": "Make node region mutable; document PR #1149's region column/option",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1156",
+     "by": "dimitri"
+    },
+    {
+     "n": 1157,
+     "title": "Track connected Postgres server version and Citus extension version",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1157",
+     "by": "dimitri"
+    },
+    {
+     "n": 1158,
+     "title": "Fix #1025: self-fenced primary deadlocks forever on an unreachable goal state",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1158",
+     "by": "dimitri"
+    },
+    {
+     "n": 1160,
+     "title": "Add sequence diagrams for monitoring, FSM, and fault-tolerance docs",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1160",
+     "by": "dimitri"
+    },
+    {
+     "n": 1161,
+     "title": "Timeline-fork detection: fix #683 unrecoverable state after failed switchover",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1161",
+     "by": "dimitri"
+    },
+    {
+     "n": 1162,
+     "title": "docs: add sequence diagrams for the two remaining Unhealthy Nodes scenarios",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1162",
+     "by": "dimitri"
+    },
+    {
+     "n": 1163,
+     "title": "ci: skip the build/test matrix on docs-only changes",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1163",
+     "by": "dimitri"
+    },
+    {
+     "n": 1164,
+     "title": "Add 'pg_autoctl inspect fsm mermaid' phase diagrams for the keeper FSM",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1164",
+     "by": "dimitri"
+    },
+    {
+     "n": 1165,
+     "title": "Fix #774: monitor can assign a primary an unreachable goal state during failover",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1165",
+     "by": "dimitri"
+    },
+    {
+     "n": 1169,
+     "title": "Fix #1168: wait_primary -> draining/demote_timeout assignment had no KeeperFSM edge",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1169",
+     "by": "dimitri"
+    },
+    {
+     "n": 1170,
+     "title": "ci: fix dpkg-query format-string escaping in check-versions.yml",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1170",
+     "by": "dimitri"
+    },
+    {
+     "n": 1171,
+     "title": "pg_autoctl: retry perform_failover on transient monitor deadlocks (#1004)",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1171",
+     "by": "dimitri"
+    },
+    {
+     "n": 1172,
+     "title": "Replace flat 10s Postgres-ready timeout with pg_control REDO progress tracking",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1172",
+     "by": "dimitri"
+    },
+    {
+     "n": 1173,
+     "title": "Distinguish a zombie postmaster from a live one in get_pgpid()",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1173",
+     "by": "dimitri"
+    },
+    {
+     "n": 1174,
+     "title": "Scrub the monitor password from every log call site",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1174",
+     "by": "dimitri"
+    },
+    {
+     "n": 1175,
+     "title": "Make pg_autoctl show state --local read-only",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1175",
+     "by": "dimitri"
+    },
+    {
+     "n": 1176,
+     "title": "Fix #1122: pg_autoctl config check swapped PID and port in log message",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1176",
+     "by": "dimitri"
+    },
+    {
+     "n": 1177,
+     "title": "Fix 10 CI flakes found in a recent-failures sweep",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1177",
+     "by": "dimitri"
+    },
+    {
+     "n": 1179,
+     "title": "monitor: drain health check socket before closing to avoid spurious RST (#916) + fix pytest/single Hangup flake",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1179",
+     "by": "dimitri"
+    },
+    {
+     "n": 1180,
+     "title": "monitor: enable server-side TCP keepalives + tcp_user_timeout (#1028)",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1180",
+     "by": "dimitri"
+    },
+    {
+     "n": 1182,
+     "title": "runprogram: ignore SIGHUP around external subprocesses to stop reload signals killing them",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1182",
+     "by": "dimitri"
+    },
+    {
+     "n": 1183,
+     "title": "pgaftest/pg_autoctl: step-mode tooling (no-autopilot, fsm step, report/advance split)",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1183",
+     "by": "dimitri"
+    },
+    {
+     "n": 1184,
+     "title": "Makefile: fix docker-check/docker-indent from a git worktree",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1184",
+     "by": "dimitri"
+    },
+    {
+     "n": 1185,
+     "title": "Replace the monitor's hand-written FSM dispatch with a declarative MonitorFSM[] table + keeper reachability cross-check",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1185",
+     "by": "dimitri"
+    },
+    {
+     "n": 1187,
+     "title": "Fix the Citus tutorial spec, and two pgaftest bugs it exposed",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1187",
+     "by": "dimitri"
+    },
+    {
+     "n": 1191,
+     "title": "pg_autoctl: vendor PostgreSQL's pg_receivewal (REL_14_STABLE) in-process",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1191",
+     "by": "dimitri"
+    },
+    {
+     "n": 1194,
+     "title": "pg_autoctl: relocate vendored pg_receivewal to src/bin/common",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1194",
+     "by": "dimitri"
+    }
+   ],
+   "closed": [
+    {
+     "n": 1111,
+     "title": "Add PostgreSQL 18 support",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1111",
+     "by": "jhf"
+    },
+    {
+     "n": 1114,
+     "title": "monitor: fix report_lsn deadlock when quorum nodes are permanently unavailable",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1114",
+     "by": "nmcc1212"
+    },
+    {
+     "n": 1116,
+     "title": "Fix missing dbname in primary_conninfo for PG 17 slot sync",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1116",
+     "by": "RToledo07"
+    },
+    {
+     "n": 1120,
+     "title": "Add PostgreSQL 18 support",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1120",
+     "by": "shirkevich"
+    },
+    {
+     "n": 1125,
+     "title": "pgaftest: new test infrastructure, GitHub Actions CI, upgrade test",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1125",
+     "by": "dimitri"
+    },
+    {
+     "n": 1132,
+     "title": "test tooling: pgaftest binary, .pgaf spec suite, CI modernisation",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1132",
+     "by": "dimitri"
+    },
+    {
+     "n": 1192,
+     "title": "common: add ifaddr and server-side SCRAM, adapted from PostgreSQL",
+     "url": "https://github.com/hapostgres/pg_auto_failover/pull/1192",
+     "by": "dimitri"
+    }
+   ],
+   "issues": [
+    {
+     "n": 482,
+     "title": "Dropping nodes during `join_primary` results in illegal state transition",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/482",
+     "by": "jchampio",
+     "fixedBy": [
+      {
+       "n": 1185,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1185"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 554,
+     "title": "The monitor doesn't update the nodes' states when replication connection is corrupted.",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/554",
+     "by": "gfphoenix78",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 683,
+     "title": "Unrecoverable state after failed switchover",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/683",
+     "by": "Navid2zp",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 774,
+     "title": "How to recover from a current/assigned state combination without a possible state transition path?",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/774",
+     "by": "jnehlmeier",
+     "fixedBy": [
+      {
+       "n": 1165,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1165"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 997,
+     "title": "2 nodes + witness = 3 data centers (problem case detected)",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/997",
+     "by": "sgrinko",
+     "fixedBy": [
+      {
+       "n": 1149,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1149"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1014,
+     "title": "Switchover and failover get stuck in the report_lsn status in certain configurations",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1014",
+     "by": "xinferum",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1025,
+     "title": "Possible FAILURE STATE in State Machine",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1025",
+     "by": "Nhyalgotphores",
+     "fixedBy": [
+      {
+       "n": 1158,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1158"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1032,
+     "title": "Both the data nodes left in read/write mode",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1032",
+     "by": "karthikyellapragada",
+     "fixedBy": [
+      {
+       "n": 1141,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1141"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1043,
+     "title": "The password of the autoctl_node account gets into the systemd logs of the pg_auto_failover service in plain text",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1043",
+     "by": "xinferum",
+     "fixedBy": [
+      {
+       "n": 1174,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1174"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1055,
+     "title": "Can the Cluster Recover in This Scenario?",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1055",
+     "by": "spkinger",
+     "fixedBy": [
+      {
+       "n": 1142,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1142"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1059,
+     "title": "Failover stuck in \"report_lsn |        fast_forward\"",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1059",
+     "by": "nijesh8",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1060,
+     "title": "Failover stuck in \"report_lsn\" and \"fast_forward\" states indefinitely.",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1060",
+     "by": "nijesh8",
+     "fixedBy": [
+      {
+       "n": 1143,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1143"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1062,
+     "title": "New primary stuck at unhealthy state after network issues between original primary and the monitor",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1062",
+     "by": "rmondegar",
+     "fixedBy": [
+      {
+       "n": 1141,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1141"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1094,
+     "title": "How to integrate other modules with pg_auto_failover ?",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1094",
+     "by": "omyhub",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1107,
+     "title": "Frequent failover errors: nodeKindToString: unknown node kind xx",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1107",
+     "by": "tboevil",
+     "fixedBy": [
+      {
+       "n": 1139,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1139"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1113,
+     "title": "Last database stuck in report_lsn",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1113",
+     "by": "nmcc1212",
+     "fixedBy": [
+      {
+       "n": 1142,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1142"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1117,
+     "title": "Release v2.3 with PostgreSQL 18 support is planned?",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1117",
+     "by": "xinferum",
+     "fixedBy": [
+      {
+       "n": 1144,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1144"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1119,
+     "title": "PostgreSQL 18 support and tagged release timeline",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1119",
+     "by": "RamaTripathi",
+     "fixedBy": [
+      {
+       "n": 1144,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1144"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1122,
+     "title": "pg_autoctl config check: INFO confuses PID with port and vice versa",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1122",
+     "by": "u1sge",
+     "fixedBy": [
+      {
+       "n": 1176,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1176"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1123,
+     "title": "2.2 fails to build against v19 beta1",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1123",
+     "by": "devrimgunduz",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1154,
+     "title": "`pg_autoctl show state --local` should be read-only",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1154",
+     "by": "tboevil",
+     "fixedBy": [
+      {
+       "n": 1175,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1175"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1166,
+     "title": "keeper deadlocks on a zombie postmaster: get_pgpid() uses kill(pid, 0), which cannot distinguish a zombie from a live process",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1166",
+     "by": "tboevil",
+     "fixedBy": [
+      {
+       "n": 1173,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1173"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1167,
+     "title": "Make the Postgres readiness wait in local_postgres_wait_until_ready() configurable",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1167",
+     "by": "tboevil",
+     "fixedBy": [
+      {
+       "n": 1172,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1172"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1168,
+     "title": "Two-node auto-failover trigger can assign draining to a primary already at wait_primary (no KeeperFSM edge)",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1168",
+     "by": "dimitri",
+     "fixedBy": [
+      {
+       "n": 1169,
+       "url": "https://github.com/hapostgres/pg_auto_failover/pull/1169"
+      }
+     ],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 1181,
+     "title": "Container initialization limitations with `pg_autoctl node run`",
+     "url": "https://github.com/hapostgres/pg_auto_failover/issues/1181",
+     "by": "notarun",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    }
+   ],
+   "releases": [],
+   "lastRelease": {
+    "tag": "v2.2",
+    "url": "https://github.com/hapostgres/pg_auto_failover/releases/tag/v2.2",
+    "date": "2025-04-03"
+   },
+   "backlog": {
+    "asOf": "2026-09-30",
+    "start": {
+     "issues": 104,
+     "prs": 21,
+     "waitingIssues": 100,
+     "waitingPRs": 19
+    },
+    "end": {
+     "issues": 89,
+     "prs": 21,
+     "waitingIssues": 86,
+     "waitingPRs": 15
+    }
+   },
+   "opened": {
+    "prs": [
+     {
+      "n": 1125,
+      "title": "pgaftest: new test infrastructure, GitHub Actions CI, upgrade test",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1125",
+      "by": "dimitri",
+      "state": "closed"
+     },
+     {
+      "n": 1126,
+      "title": "ci: replace ad-hoc linting job with citus/stylechecker:no-py style check",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1126",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1127,
+      "title": "fix: three backportable bug fixes in pg_autoctl",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1127",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1128,
+      "title": "ci: split build and test into separate jobs, upgrade actions to Node 24",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1128",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1129,
+      "title": "remove: delete unmaintained Azure integration",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1129",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1130,
+      "title": "refactor: add pg_autoctl inspect and manual sub-command groups",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1130",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1131,
+      "title": "feat: pg_autoctl node — declarative node lifecycle from a single ini file",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1131",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1132,
+      "title": "test tooling: pgaftest binary, .pgaf spec suite, CI modernisation",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1132",
+      "by": "dimitri",
+      "state": "closed"
+     },
+     {
+      "n": 1133,
+      "title": "fix: hoist intToString() temporaries to avoid dangling strValue pointers",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1133",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1134,
+      "title": "tests: migrate from nosetests to pytest",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1134",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1135,
+      "title": "pg_autoctl: add commands and options required by the pgaftest runner",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1135",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1136,
+      "title": "refactor: extract shared utility sources into src/bin/common/",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1136",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1137,
+      "title": "feat: add pgaftest binary, tutorial specs, and CI workflow",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1137",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1138,
+      "title": "tests: add pgaftest .pgaf spec suite and CI workflow",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1138",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1139,
+      "title": "Fix buffer overflow in parseTimeLineHistory when timeline > 1024",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1139",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1140,
+      "title": "fix: resolve compiler warnings on macOS (clang) and Linux",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1140",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1141,
+      "title": "monitor: fix NodeIsHealthy and stale struct in NodeActive, add SQL regression test",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1141",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1142,
+      "title": "Add pgautofailover.guard_data_loss GUC and pg_autoctl perform failover --allow-data-loss",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1142",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1143,
+      "title": "Monitor: detect and recover from fast_forward candidate stuck with all WAL sources unhealthy",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1143",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1144,
+      "title": "Add PostgreSQL 17, 18, and 19 support",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1144",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1145,
+      "title": "ci: unified workflow with build-once image sharing and cross-run layer cache",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1145",
+      "by": "dimitri",
+      "state": "open"
+     },
+     {
+      "n": 1146,
+      "title": "keeper: send node_active reports to monitor during graceful shutdown",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1146",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1147,
+      "title": "Fix Postgres readiness race in FSM transitions",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1147",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1148,
+      "title": "ci: overhaul CI infrastructure",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1148",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1149,
+      "title": "Fix 3-DC split-brain: monitor assigns wait_primary on replication stall (issue #997)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1149",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1150,
+      "title": "pgaftest: DSL/runner improvements + monitor fixes",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1150",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1151,
+      "title": "monitor: run pg_regress tests serially via a real schedule file",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1151",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1152,
+      "title": "ci: dump regression.diffs on installcheck failure in the build image",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1152",
+      "by": "dimitri",
+      "state": "open"
+     },
+     {
+      "n": 1153,
+      "title": "tests: fix 5 unrelated CI flakes in pytest/pgaftest harnesses",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1153",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1155,
+      "title": "Route graceful SIGTERM shutdown through maintenance instead of a signal race",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1155",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1156,
+      "title": "Make node region mutable; document PR #1149's region column/option",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1156",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1157,
+      "title": "Track connected Postgres server version and Citus extension version",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1157",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1158,
+      "title": "Fix #1025: self-fenced primary deadlocks forever on an unreachable goal state",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1158",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1160,
+      "title": "Add sequence diagrams for monitoring, FSM, and fault-tolerance docs",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1160",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1161,
+      "title": "Timeline-fork detection: fix #683 unrecoverable state after failed switchover",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1161",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1162,
+      "title": "docs: add sequence diagrams for the two remaining Unhealthy Nodes scenarios",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1162",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1163,
+      "title": "ci: skip the build/test matrix on docs-only changes",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1163",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1164,
+      "title": "Add 'pg_autoctl inspect fsm mermaid' phase diagrams for the keeper FSM",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1164",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1165,
+      "title": "Fix #774: monitor can assign a primary an unreachable goal state during failover",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1165",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1169,
+      "title": "Fix #1168: wait_primary -> draining/demote_timeout assignment had no KeeperFSM edge",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1169",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1170,
+      "title": "ci: fix dpkg-query format-string escaping in check-versions.yml",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1170",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1171,
+      "title": "pg_autoctl: retry perform_failover on transient monitor deadlocks (#1004)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1171",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1172,
+      "title": "Replace flat 10s Postgres-ready timeout with pg_control REDO progress tracking",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1172",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1173,
+      "title": "Distinguish a zombie postmaster from a live one in get_pgpid()",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1173",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1174,
+      "title": "Scrub the monitor password from every log call site",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1174",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1175,
+      "title": "Make pg_autoctl show state --local read-only",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1175",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1176,
+      "title": "Fix #1122: pg_autoctl config check swapped PID and port in log message",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1176",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1177,
+      "title": "Fix 10 CI flakes found in a recent-failures sweep",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1177",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1179,
+      "title": "monitor: drain health check socket before closing to avoid spurious RST (#916) + fix pytest/single Hangup flake",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1179",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1180,
+      "title": "monitor: enable server-side TCP keepalives + tcp_user_timeout (#1028)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1180",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1182,
+      "title": "runprogram: ignore SIGHUP around external subprocesses to stop reload signals killing them",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1182",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1183,
+      "title": "pgaftest/pg_autoctl: step-mode tooling (no-autopilot, fsm step, report/advance split)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1183",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1184,
+      "title": "Makefile: fix docker-check/docker-indent from a git worktree",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1184",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1185,
+      "title": "Replace the monitor's hand-written FSM dispatch with a declarative MonitorFSM[] table + keeper reachability cross-check",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1185",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1186,
+      "title": "Archiving & Disaster Recovery: schema through base-backup generation (M1-M5)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1186",
+      "by": "dimitri",
+      "state": "open"
+     },
+     {
+      "n": 1187,
+      "title": "Fix the Citus tutorial spec, and two pgaftest bugs it exposed",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1187",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1191,
+      "title": "pg_autoctl: vendor PostgreSQL's pg_receivewal (REL_14_STABLE) in-process",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1191",
+      "by": "dimitri",
+      "state": "merged"
+     },
+     {
+      "n": 1192,
+      "title": "common: add ifaddr and server-side SCRAM, adapted from PostgreSQL",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1192",
+      "by": "dimitri",
+      "state": "closed"
+     },
+     {
+      "n": 1193,
+      "title": "pg_walserver: standalone replication-protocol server (WAL/basebackup serve + push/pull archiving)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1193",
+      "by": "dimitri",
+      "state": "open"
+     },
+     {
+      "n": 1194,
+      "title": "pg_autoctl: relocate vendored pg_receivewal to src/bin/common",
+      "url": "https://github.com/hapostgres/pg_auto_failover/pull/1194",
+      "by": "dimitri",
+      "state": "merged"
+     }
+    ],
+    "issues": [
+     {
+      "n": 1154,
+      "title": "`pg_autoctl show state --local` should be read-only",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1154",
+      "by": "tboevil",
+      "state": "closed"
+     },
+     {
+      "n": 1159,
+      "title": "NodeID conflict when changing the monitor for datanodes",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1159",
+      "by": "xinferum",
+      "state": "open"
+     },
+     {
+      "n": 1166,
+      "title": "keeper deadlocks on a zombie postmaster: get_pgpid() uses kill(pid, 0), which cannot distinguish a zombie from a live process",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1166",
+      "by": "tboevil",
+      "state": "closed"
+     },
+     {
+      "n": 1167,
+      "title": "Make the Postgres readiness wait in local_postgres_wait_until_ready() configurable",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1167",
+      "by": "tboevil",
+      "state": "closed"
+     },
+     {
+      "n": 1168,
+      "title": "Two-node auto-failover trigger can assign draining to a primary already at wait_primary (no KeeperFSM edge)",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1168",
+      "by": "dimitri",
+      "state": "closed"
+     },
+     {
+      "n": 1178,
+      "title": "pgsql_retry_open_connection() leaks the PGconn from the timed-out attempt, accumulating orphaned idle backends on the monitor until max_connections is exhausted",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1178",
+      "by": "tboevil",
+      "state": "open"
+     },
+     {
+      "n": 1181,
+      "title": "Container initialization limitations with `pg_autoctl node run`",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1181",
+      "by": "notarun",
+      "state": "closed"
+     },
+     {
+      "n": 1188,
+      "title": "Demotion can leave stale failover slots behind, permanently blocking the slot sync worker on the new standby",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1188",
+      "by": "walminded",
+      "state": "closed"
+     },
+     {
+      "n": 1189,
+      "title": "postgresql17 pgautofailover2.2 error",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1189",
+      "by": "jiwei325",
+      "state": "open"
+     },
+     {
+      "n": 1190,
+      "title": "Build failure with newer clang",
+      "url": "https://github.com/hapostgres/pg_auto_failover/issues/1190",
+      "by": "brd",
+      "state": "open"
+     }
+    ]
+   }
+  },
+  {
+   "name": "pgextwlist",
+   "repo": "dimitri/pgextwlist",
+   "merged": [
+    {
+     "n": 59,
+     "title": "Add Maintenance & Support section to README",
+     "url": "https://github.com/dimitri/pgextwlist/pull/59",
+     "by": "dimitri"
+    }
+   ],
+   "closed": [],
+   "issues": [
+    {
+     "n": 56,
+     "title": "Optionally allow only database owners to manage extensions",
+     "url": "https://github.com/dimitri/pgextwlist/issues/56",
+     "by": "mbanck-cd",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    },
+    {
+     "n": 58,
+     "title": "Regression test failure",
+     "url": "https://github.com/dimitri/pgextwlist/issues/58",
+     "by": "devrimgunduz",
+     "fixedBy": [],
+     "reason": "COMPLETED"
+    }
+   ],
+   "releases": [
+    {
+     "tag": "v1.20",
+     "url": "https://github.com/dimitri/pgextwlist/releases/tag/v1.20",
+     "date": "2026-07-08"
+    }
+   ],
+   "lastRelease": {
+    "tag": "v1.20",
+    "url": "https://github.com/dimitri/pgextwlist/releases/tag/v1.20",
+    "date": "2026-07-08"
+   },
+   "backlog": {
+    "asOf": "2026-09-30",
+    "start": {
+     "issues": 1,
+     "prs": 0,
+     "waitingIssues": 1,
+     "waitingPRs": 0
+    },
+    "end": {
+     "issues": 0,
+     "prs": 0,
+     "waitingIssues": 0,
+     "waitingPRs": 0
+    }
+   },
+   "opened": {
+    "prs": [
+     {
+      "n": 59,
+      "title": "Add Maintenance & Support section to README",
+      "url": "https://github.com/dimitri/pgextwlist/pull/59",
+      "by": "dimitri",
+      "state": "merged"
+     }
+    ],
+    "issues": [
+     {
+      "n": 58,
+      "title": "Regression test failure",
+      "url": "https://github.com/dimitri/pgextwlist/issues/58",
+      "by": "devrimgunduz",
+      "state": "closed"
+     }
+    ]
+   }
+  }
+ ]
+}

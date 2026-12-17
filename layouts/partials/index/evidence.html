@@ -1,0 +1,49 @@
+{{/* The "what are we actually selling" proof. Public numbers from the
+     GitHub issue trackers: share of outside issues and pull requests that
+     got a first maintainer reply within a week, by period. Periods mark
+     when each project's funding ended (no employer names on purpose).
+
+     NUMBERS ARE A SNAPSHOT (17 December 2026), recomputed each quarter for
+     the letter; the period boundaries for pg_auto_failover (end of 2022),
+     pgcopydb (end of 2024) and the end of the pgloader 2017-2020 stretch
+     are the owner's to confirm before this merges. */}}
+<section class="section section_evidence" id="evidence">
+  <div class="wrapper">
+    <div class="content">
+      <h2 class="h-lead"><i class="fa-solid fa-chart-line section-icon"></i>What Funding Changed</h2>
+      <p class="subtitle">Public numbers, from the GitHub issue trackers &mdash; checkable by anyone</p>
+      <p>While these projects were funded, most issues and pull requests from outside contributors got a first maintainer reply within a week. When the funding ended, that fell sharply. This is what membership is meant to reverse &mdash; and the numbers are republished in every quarterly report, so you can see whether it worked.</p>
+      {{- /* kind: funded | mid | unfunded. One row per period; two bars per row (issues, pull requests). */ -}}
+      {{- $rows := slice
+        (dict "project" "pg_auto_failover" "periods" (slice
+          (dict "label" "Funded, to end of 2022" "kind" "funded" "i" 69 "p" 76)
+          (dict "label" "Unfunded, since 2023" "kind" "unfunded" "i" 11 "p" 8)))
+        (dict "project" "pgcopydb" "periods" (slice
+          (dict "label" "Funded, to end of 2024" "kind" "funded" "i" 76 "p" 86)
+          (dict "label" "Unfunded, since 2025" "kind" "unfunded" "i" 13 "p" 36)))
+        (dict "project" "pgloader" "periods" (slice
+          (dict "label" "Funded, 2012–2016" "kind" "funded" "i" 95 "p" 97)
+          (dict "label" "Unfunded, 2017–2020" "kind" "mid" "i" 73 "p" 75)
+          (dict "label" "Unfunded, since 2021" "kind" "unfunded" "i" 10 "p" 26))) -}}
+      <div class="evidence-chart" role="group" aria-label="Share of outside issues and pull requests that got a first maintainer reply within 7 days, funded and unfunded periods">
+        <div class="ec-head">
+          <span></span><span>Issues with a first reply within 7 days</span><span>Pull requests with a first reply within 7 days</span>
+        </div>
+        {{- range $rows }}
+        <div class="ec-project">
+          <h3>{{ .project }}</h3>
+          {{- range .periods }}
+          <div class="ec-row ec-{{ .kind }}">
+            <span class="ec-period">{{ .label }}</span>
+            <span class="ec-bar"><i style="width: {{ .i }}%"></i><b{{ if ge .i 50 }} class="in"{{ else }} style="left: calc({{ .i }}% + 8px)"{{ end }}>{{ .i }}%</b></span>
+            <span class="ec-bar"><i style="width: {{ .p }}%"></i><b{{ if ge .p 50 }} class="in"{{ else }} style="left: calc({{ .p }}% + 8px)"{{ end }}>{{ .p }}%</b></span>
+          </div>
+          {{- end }}
+        </div>
+        {{- end }}
+        <p class="ec-legend"><span class="ec-key ec-funded"></span>Funded <span class="ec-key ec-mid"></span>Unfunded, earlier <span class="ec-key ec-unfunded"></span>Unfunded, since</p>
+      </div>
+      <p class="tier-note">Outside contributors only. A first reply is the first comment by a maintainer; for pull requests, a merge or a close also counts. Issues closed without a maintainer reply are not counted. Computed from the GitHub API on 17 December 2026. <a href="/letters/">Read the latest report &rarr;</a></p>
+    </div>
+  </div>
+</section>

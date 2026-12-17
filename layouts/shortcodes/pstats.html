@@ -1,0 +1,18 @@
+{{- /* A project's quarter in one line, under its heading in the report. */ -}}
+{{- $d := index hugo.Data.letters .Page.File.ContentBaseName -}}
+{{- $name := .Get 0 -}}
+{{- range $d.projects }}{{ if eq .name $name }}
+{{- $open := add .backlog.end.issues .backlog.end.prs }}
+<p class="pstats">
+{{- if or .merged .closed .issues }}
+  <span><b>{{ len .merged }}</b> pull requests merged</span>
+  <span><b>{{ len .issues }}</b> issues resolved</span>
+  {{- with .releases }}<span><b>{{ len . }}</b> {{ if eq (len .) 1 }}release{{ else }}releases{{ end }}</span>{{ end }}
+{{- else }}
+  {{- $com := add (len (where .opened.prs "by" "not in" $d.maintainers)) (len (where .opened.issues "by" "not in" $d.maintainers)) }}
+  <span class="pstats-quiet">no maintenance time</span>
+  <span><b>{{ $com }}</b> opened by the community</span>
+{{- end }}
+  <span><b>{{ $open }}</b> open at the end of the quarter</span>
+</p>
+{{- end }}{{ end -}}

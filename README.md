@@ -16,16 +16,16 @@ Open source powers production systems, but maintenance is often unfunded.
 This project provides a simple, productized model:
 
   - Users fund the tools they depend on
-  - Work is prioritized through a queue + triage targets
-  - Fixes and improvements ship in quarterly releases
+  - Funded tiers get a written first assessment within 5 business days (a target, not a guarantee)
+  - Releases target a quarterly cadence; funding makes each cycle happen
 
 The result is predictable, accountable upstream maintenance.
 
 ## Key Concepts
 
-  - Priority queue — paid tiers move work forward
+  - Ahead of the public queue — funded tiers are looked at first
   - Async-first — no meetings, no consulting overhead
-  - Quarterly releases — predictable delivery cadence
+  - Quarterly release cadence — the goal, made possible by funding
   - Upstream-first — fixes happen at the source
 
 ## Support
