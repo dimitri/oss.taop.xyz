@@ -2,7 +2,7 @@
        each one a link. Data comes from scripts/letter-data.py, which writes
        data/letters/<letter file name>.json. A project where nothing closed
        gets a "quiet quarter" panel instead: what the community opened, what
-       is waiting, and why one maintainer cannot cover four projects at once. */ -}}
+       is waiting, and how the work is organised in focused cycles. */ -}}
 {{- $d := index hugo.Data.letters .Page.File.ContentBaseName -}}
 {{- if $d -}}
 {{- $merged := 0 -}}{{- $issues := 0 -}}{{- $releases := 0 -}}{{- $comPRs := 0 -}}{{- $comIssues := 0 -}}
@@ -111,7 +111,7 @@
     {{- else }}
     <p class="quiet-count">No new issues or pull requests were opened this quarter.</p>
     {{- end }}
-    <p class="quiet-why">One maintainer cannot work on four projects at the same time. This quarter my time went to {{ delimit $active ", " " and " }}. Funding is what lets every project get its turn.</p>
+    <p class="quiet-why">I work in focused cycles, one or two projects at a time, so each gets my full attention instead of a fraction of it. This quarter&rsquo;s cycle went to {{ delimit $active ", " " and " }}. Members&rsquo; roadmap votes help decide which project comes next.</p>
   </section>
   {{- end }}
   {{- end }}
