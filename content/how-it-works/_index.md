@@ -29,7 +29,7 @@ description: "What membership buys, what it does not, and the process behind it:
           <i class="fa-solid fa-circle-check"></i>
           <div>
             <h3>You buy</h3>
-            <p>Continuity: the four tools stay maintained, funded together by the companies that run them. A written first assessment of your issues within 5 business days (a target). Your issues looked at ahead of the public queue. A say in the roadmap, at the level of your tier. Access to the author, asynchronously, by GitHub or email, within the same 5-business-day target. A public quarterly letter that shows what was done.</p>
+            <p>Continuity: the four tools stay maintained, with the companies that run them funding the work together. A written first assessment of your issues within 5 business days (a target). Your issues looked at ahead of the public queue. A say in the roadmap, at the level of your tier. Access to the author, asynchronously, by GitHub or email, within the same 5-business-day target. A public quarterly letter that shows what was done.</p>
           </div>
         </div>
         <div class="list-divided-item">
@@ -81,7 +81,7 @@ description: "What membership buys, what it does not, and the process behind it:
         <li>
           <span class="step-n">05</span>
           <h3>Reported</h3>
-          <p>The quarterly letter says what shipped, what did not, and whether the targets were met.</p>
+          <p>The quarterly report says what shipped, what did not, and whether the targets were met.</p>
         </li>
       </ol>
     </div>
@@ -113,7 +113,7 @@ description: "What membership buys, what it does not, and the process behind it:
           <i class="fa-solid fa-tag"></i>
           <div>
             <h3>Releases target a quarterly cadence</h3>
-            <p>That is the goal. Each cycle happens because funding covers it; when it does not, the letter says so plainly. Release Sponsors can fund and shape one specific cycle.</p>
+            <p>That is the goal. Each cycle happens because funding covers it; when it does not, the report says so plainly. Release Sponsors can fund and shape one specific cycle.</p>
           </div>
         </div>
         <div class="list-divided-item">
@@ -150,7 +150,7 @@ description: "What membership buys, what it does not, and the process behind it:
     <div class="content">
       <h2 class="h-lead"><i class="fa-solid fa-chart-line section-icon"></i>What Is Measured and Published</h2>
       <p class="subtitle">Targets are only worth something if you can check them</p>
-      <p>Every quarterly letter publishes two numbers, computed from the GitHub trackers: the share of outside issues and pull requests that got a first maintainer reply within 7 days (the same table as on the <a href="/#evidence">home page</a>), and, for funded tiers, how many first assessments met the 5-business-day target. There is no penalty clause, because this is a commitment of means. What I do instead is publish the numbers, including when they are bad.</p>
+      <p>Every quarterly report publishes two numbers, computed from the GitHub trackers: the share of outside issues and pull requests that got a first maintainer reply within 7 days (the same table as on the <a href="/#evidence">home page</a>), and, for funded tiers, how many first assessments met the 5-business-day target. There is no penalty clause, because this is a commitment of means. What I do instead is publish the numbers, including when they are bad.</p>
     </div>
   </div>
 </section>

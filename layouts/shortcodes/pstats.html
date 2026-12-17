@@ -1,4 +1,4 @@
-{{- /* A project's quarter in one line, under its heading in the letter. */ -}}
+{{- /* A project's quarter in one line, under its heading in the report. */ -}}
 {{- $d := index hugo.Data.letters .Page.File.ContentBaseName -}}
 {{- $name := .Get 0 -}}
 {{- range $d.projects }}{{ if eq .name $name }}

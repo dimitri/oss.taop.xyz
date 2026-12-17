@@ -8,7 +8,7 @@
 <section class="section section_projects">
   <div class="wrapper">
     <div class="content">
-      <h2 class="h-lead"><i class="fa-solid fa-boxes-stacked section-icon"></i>Four PostgreSQL Tools, One Maintainer</h2>
+      <h2 class="h-lead"><i class="fa-solid fa-boxes-stacked section-icon"></i>Four PostgreSQL Tools, One Author</h2>
       <p class="subtitle">Migration, replication, high availability, and multi-tenant extension safety</p>
       <div class="projects_grid projects_grid_2col">
         <div class="project_card">
@@ -17,8 +17,8 @@
           <p class="project_subtitle">MySQL, SQLite and MS SQL Server &rarr; PostgreSQL migration</p>
           <p>Connects to the source database, converts the schema to
           PostgreSQL conventions, and loads the data in parallel from one
-          command. Maintained since 2005, and the tool named in nearly
-          every MySQL-to-PostgreSQL migration guide written since.</p>
+          command. Maintained since 2005, and cited in many
+          MySQL-to-PostgreSQL migration guides since.</p>
           <p class="project_meta">6,471 GitHub stars &middot; <a href="https://yesql.fr/en/campaigns/oracle-pgloader-v4/" target="_blank" rel="noopener">Oracle support: open for funding</a></p>
           <div class="project_links">
             <a href="/pgloader/" class="btn btn-secondary">pgloader maintenance &rarr;</a>
@@ -31,7 +31,9 @@
           <p class="project_subtitle">PostgreSQL-to-PostgreSQL copies and major-version upgrades</p>
           <p>Copies a database with minimal downtime using logical
           replication &mdash; the practical path for a major-version
-          upgrade or a move between providers. Powers Azure Database for
+          upgrade or a move between providers, and keeps the target in sync with
+          change data capture (<code>--follow</code>, DDL support included).
+          Powers Azure Database for
           PostgreSQL&rsquo;s official Migration Service.</p>
           <p class="project_meta">1,531 GitHub stars &middot; Microsoft, PlanetScale, Neon, Timescale</p>
           <div class="project_links">
