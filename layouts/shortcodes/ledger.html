@@ -115,6 +115,6 @@
   </section>
   {{- end }}
   {{- end }}
-  <p class="ledger-note">Built from the GitHub history by <code>scripts/letter-data.py</code>: every pull request and issue closed between {{ $d.from }} and {{ $d.to }} in the four repositories. Nothing is left out because it looks small.</p>
+  <p class="ledger-note">Every pull request and issue closed from {{ (time.AsTime $d.from).Format "2 January" }} to {{ (time.AsTime (index $d.projects 0).backlog.asOf).Format "2 January 2006" }} in the four repositories, straight from GitHub.</p>
 </div>
 {{- end -}}
