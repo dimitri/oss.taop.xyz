@@ -29,7 +29,7 @@ description: "What membership buys, what it does not, and the process behind it:
           <i class="fa-solid fa-circle-check"></i>
           <div>
             <h3>You buy</h3>
-            <p>Continuity: the four tools stay maintained, funded together by the companies that run them. A written first assessment of your issues within 5 business days (a target). Your issues looked at ahead of the public queue. A say in the roadmap, at the level of your tier. A direct line to the author. A public quarterly letter that shows what was done.</p>
+            <p>Continuity: the four tools stay maintained, funded together by the companies that run them. A written first assessment of your issues within 5 business days (a target). Your issues looked at ahead of the public queue. A say in the roadmap, at the level of your tier. Access to the author, asynchronously, by GitHub or email, within the same 5-business-day target. A public quarterly letter that shows what was done.</p>
           </div>
         </div>
         <div class="list-divided-item">
