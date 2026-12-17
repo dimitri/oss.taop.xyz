@@ -80,8 +80,8 @@ description: "What membership buys, what it does not, and the process behind it:
         </li>
         <li>
           <span class="step-n">05</span>
-          <h3>Reported</h3>
-          <p>The quarterly report says what shipped, what did not, and whether the targets were met.</p>
+          <h3>Accounted for</h3>
+          <p>Whatever happened to your issue, it shows up in the quarterly report: what shipped, what did not, and whether the 5-business-day target was met.</p>
         </li>
       </ol>
     </div>
