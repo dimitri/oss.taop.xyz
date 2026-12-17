@@ -748,3 +748,30 @@ body.oss .pstats b { font: 500 19px 'Bookman', Georgia, serif; color: var(--plum
 body.oss .pstats .pstats-quiet { font-weight: 700; color: var(--gold); letter-spacing: .02em; }
 @media (max-width: 820px) { body.oss .letter-body > ul { column-count: 1; } }
 body.oss .section .tier-annual { font: 400 12.5px 'Lato', sans-serif; color: var(--ink-soft); margin: 2px 0 0; }
+
+/* Evidence chart: funded vs unfunded first-reply rates, bars on a common 0-100% scale. */
+body.oss .evidence-chart { margin: 28px 0 8px; max-width: 1100px; }
+body.oss .ec-head, body.oss .ec-row { display: grid; grid-template-columns: 190px 1fr 1fr; column-gap: 28px; align-items: center; }
+body.oss .ec-head span { font: 700 12px 'Lato', sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); padding-bottom: 8px; }
+body.oss .ec-project { padding: 14px 0 6px; border-top: 1px solid var(--rule); }
+body.oss .ec-project h3 { font: 500 17px/1.2 'Bookman', Georgia, serif; color: var(--plum); margin: 0 0 4px; padding: 0; }
+body.oss .ec-row { padding: 5px 0; }
+body.oss .ec-period { font: 400 14px 'Lato', sans-serif; color: var(--ink-soft); }
+body.oss .ec-unfunded .ec-period { color: var(--ink); font-weight: 700; }
+body.oss .ec-bar { position: relative; display: block; height: 24px; background: rgba(55,38,73,.07); border-radius: 3px; }
+body.oss .ec-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--sky); }
+body.oss .ec-mid .ec-bar i { background: #9a8aab; }
+body.oss .ec-unfunded .ec-bar i { background: var(--plum); }
+body.oss .ec-bar b { position: absolute; top: 0; line-height: 24px; font: 700 13px/24px 'Lato', sans-serif; font-variant-numeric: tabular-nums; color: var(--ink); }
+body.oss .ec-bar b.in { left: 8px; color: #fff; }
+body.oss .ec-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 14px 0 0; font: 400 13px 'Lato', sans-serif; color: var(--ink-soft); }
+body.oss .ec-key { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: -10px; }
+body.oss .ec-key.ec-funded { background: var(--sky); }
+body.oss .ec-key.ec-mid { background: #9a8aab; }
+body.oss .ec-key.ec-unfunded { background: var(--plum); }
+@media (max-width: 760px) {
+  body.oss .ec-head { display: none; }
+  body.oss .ec-row { grid-template-columns: 1fr 1fr; row-gap: 4px; }
+  body.oss .ec-period { grid-column: 1 / -1; }
+}
+
