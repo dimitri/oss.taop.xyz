@@ -288,7 +288,7 @@ description: "Last release, recent improvements, and what's next for pgloader, p
       <h2><i class="fa-solid fa-arrow-up-9-1 section-icon"></i>How Work Gets Prioritized</h2>
       <ul class="priority_list">
         <li>Production blockers and data-loss risks come first</li>
-        <li>Funded tiers are looked at ahead of the public queue</li>
+        <li>Security reports and data-loss bugs come first for everyone; funded tiers are looked at ahead of the public queue (<a href="/how-it-works/">how it works</a>)</li>
         <li>Releases target a quarterly cadence; funding makes each cycle happen</li>
         <li>Cross-project improvements are prioritized when they unlock multiple use cases</li>
       </ul>
