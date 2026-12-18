@@ -1,0 +1,23 @@
+{{/* The latest quarter, straight from the report data: what was done in the
+     open. Placed right after the hero so the first numbers a visitor sees
+     are work, not a problem. Totals use the same counting as the ledger. */}}
+{{- $keys := slice }}{{ range $k, $v := hugo.Data.letters }}{{ $keys = $keys | append $k }}{{ end }}
+{{- if $keys }}
+{{- $latest := index (sort $keys) (sub (len $keys) 1) }}
+{{- $d := index hugo.Data.letters $latest }}
+{{- $merged := 0 }}{{ $issues := 0 }}
+{{- range $d.projects }}{{ $merged = add $merged (len .merged) }}{{ $issues = add $issues (len .issues) }}{{ end }}
+<section class="section section_shipped">
+  <div class="wrapper">
+    <div class="content">
+      <h2><i class="fa-solid fa-boxes-packing section-icon"></i>Last Quarter, in the Open</h2>
+      <dl class="ledger-tiles">
+        <div><dt>Pull requests merged</dt><dd>{{ $merged }}</dd></div>
+        <div><dt>Issues resolved</dt><dd>{{ $issues }}</dd></div>
+        <div><dt>Outside contributors merged</dt><dd>{{ len $d.contributors }}</dd></div>
+      </dl>
+      <p>Every one of them is a link in <a href="/letters/{{ $latest }}/">the quarterly report</a>, with what is still open and what comes next.</p>
+    </div>
+  </div>
+</section>
+{{- end }}

@@ -1,33 +1,32 @@
-{{/* Rewritten from the reader's side. The old copy led with the
-     maintainer's plight — "burning out maintainers" — which asks the
-     reader for sympathy before it has given them a reason. The cost of
-     unfunded maintenance lands on the person running the software, and
-     that is the argument that closes. */}}
+{{/* What the funding pays for, from the reader's side. Replaces a section
+     that described the cost of nobody being paid: accurate, but it read as
+     "pay or it gets worse" and put the pressure on the visitor. This one
+     says what the work is. */}}
 <section class="section section_hero">
   <div class="wrapper">
     <div class="content">
-      <h2 class="h-lead"><i class="fa-solid fa-hourglass-half section-icon"></i>Unfunded Maintenance Becomes Your Problem</h2>
-      <p class="subtitle">Not eventually &mdash; on the day you hit the bug</p>
-      <p>Most of these projects were born inside a company, on someone's
-      salary. That sponsorship is gone; the software is still in
-      production everywhere. The gap doesn't show up until the day your
-      migration hits an edge case, or a failover doesn't complete, and the
-      fix is upstream in a queue with no owner and no date.</p>
+      <h2 class="h-lead"><i class="fa-solid fa-screwdriver-wrench section-icon"></i>What Funded Maintenance Covers</h2>
+      <p class="subtitle">The steady work that keeps four PostgreSQL tools usable in production</p>
+      <p>Most of these projects were born inside a company, and the software
+      now runs in production everywhere. Keeping it running is a weekly job:
+      reproducing a report from your system, reviewing what contributors
+      send, following each new PostgreSQL release, and publishing fixes for
+      everyone. Funding is what gives that job a place in the week.</p>
       <div class="cost-grid">
         <div class="cost-card">
-          <i class="fa-solid fa-clock"></i>
-          <h3>The wait</h3>
-          <p>A public issue has no owner and no date. Your release does. Whatever your team does while waiting is unplanned work.</p>
+          <i class="fa-solid fa-bug"></i>
+          <h3>An owner for your issue</h3>
+          <p>Funded tiers get a written first assessment within 5 business days (a target): reproduced, needs more information, scheduled, or declined with a reason.</p>
         </div>
         <div class="cost-card">
-          <i class="fa-solid fa-screwdriver-wrench"></i>
-          <h3>The workaround</h3>
-          <p>Patching around an upstream bug means you now maintain a fork, or a hack, forever &mdash; and you own every regression it causes.</p>
+          <i class="fa-solid fa-code-pull-request"></i>
+          <h3>Fixes that land upstream</h3>
+          <p>A fix is published for everyone and maintained by the project, so you stop carrying a fork or a workaround of your own.</p>
         </div>
         <div class="cost-card">
-          <i class="fa-solid fa-triangle-exclamation"></i>
-          <h3>The risk</h3>
-          <p>A tool nobody is paid to maintain is a tool that can go unmaintained between your evaluation and your cutover.</p>
+          <i class="fa-solid fa-database"></i>
+          <h3>Ready for the next PostgreSQL</h3>
+          <p>Compatibility with each new major version is worked on from the first beta, with its status published on the roadmap.</p>
         </div>
       </div>
     </div>
