@@ -757,18 +757,19 @@ body.oss .ec-project { padding: 14px 0 6px; border-top: 1px solid var(--rule); }
 body.oss .ec-project h3 { font: 500 17px/1.2 'Bookman', Georgia, serif; color: var(--plum); margin: 0 0 4px; padding: 0; }
 body.oss .ec-row { padding: 5px 0; }
 body.oss .ec-period { font: 400 14px 'Lato', sans-serif; color: var(--ink-soft); }
-body.oss .ec-unfunded .ec-period { color: var(--ink); font-weight: 700; }
+body.oss .ec-unfunded .ec-period { color: var(--ink); }
 body.oss .ec-bar { position: relative; display: block; height: 24px; background: rgba(55,38,73,.07); border-radius: 3px; }
 body.oss .ec-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--sky); }
-body.oss .ec-mid .ec-bar i { background: #9a8aab; }
-body.oss .ec-unfunded .ec-bar i { background: var(--plum); }
+body.oss .ec-mid .ec-bar i { background: #b9adc6; }
+body.oss .ec-unfunded .ec-bar i { background: #8f7fa3; }
 body.oss .ec-bar b { position: absolute; top: 0; line-height: 24px; font: 700 13px/24px 'Lato', sans-serif; font-variant-numeric: tabular-nums; color: var(--ink); }
 body.oss .ec-bar b.in { left: 8px; color: #fff; }
+body.oss .ec-mid .ec-bar b.in { color: var(--ink); }
 body.oss .ec-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 14px 0 0; font: 400 13px 'Lato', sans-serif; color: var(--ink-soft); }
 body.oss .ec-key { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: -10px; }
 body.oss .ec-key.ec-funded { background: var(--sky); }
-body.oss .ec-key.ec-mid { background: #9a8aab; }
-body.oss .ec-key.ec-unfunded { background: var(--plum); }
+body.oss .ec-key.ec-mid { background: #b9adc6; }
+body.oss .ec-key.ec-unfunded { background: #8f7fa3; }
 @media (max-width: 760px) {
   body.oss .ec-head { display: none; }
   body.oss .ec-row { grid-template-columns: 1fr 1fr; row-gap: 4px; }
@@ -799,3 +800,6 @@ body.oss .section .ai-article .list-divided-item p { font-size: 17px; line-heigh
 body.oss .section .content.ai-article > p.ai-source { font-size: 13px; }
 body.oss .ai-article .list-divided-item h3 { margin-bottom: 4px; }
 
+
+body.oss .section_shipped .ledger-tiles { grid-template-columns: repeat(3, 1fr); max-width: 760px; }
+body.oss .section_shipped h2 { margin-bottom: 4px; }

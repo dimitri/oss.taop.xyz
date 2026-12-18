@@ -11,7 +11,7 @@ options.
 
 ## Purpose
 
-Open source powers production systems, but maintenance is often unfunded.
+Open source powers production systems, and maintenance needs funding to be steady.
 
 This project provides a simple, productized model:
 
