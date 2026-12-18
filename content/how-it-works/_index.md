@@ -10,7 +10,7 @@ description: "What membership buys, what it does not, and the process behind it:
       <p class="hero-kicker">The process, in writing</p>
       <h1>How Funded Maintenance Works</h1>
       <p class="subtitle">What you buy, what you do not, and what you can check afterwards</p>
-      <p>The software is open source, as is, best effort. Funding pays for the maintainer's time, so the tools keep being maintained and get my full focus. What I commit to is how the work is done, in the open, and I publish whether I kept those commitments. I do not promise outcomes.</p>
+      <p>The software is open source, as is, best effort. The aim is tools that are maintained sustainably and predictably, and that is only possible because funding pays for the maintainer's time and gives them my full focus. How the work is done, in the open, is offered to everyone, not just to paying members, and I publish whether I kept to it. I do not promise outcomes.</p>
       <div class="buttons">
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>
         <a href="/letters/" class="btn btn-secondary">Read the Latest Report</a>
@@ -120,7 +120,7 @@ description: "What membership buys, what it does not, and the process behind it:
           <i class="fa-solid fa-database"></i>
           <div>
             <h3>New PostgreSQL majors, tracked in the open</h3>
-            <p>Compatibility with each new PostgreSQL major version is worked on from the first beta, and its status is published on the <a href="/roadmap/">roadmap</a>.</p>
+            <p>Compatibility with each new PostgreSQL major version is worked on from the first beta, and its status is published on the <a href="/roadmap/">roadmap</a>. Not every project is worked on every week, and the reports show which ones were. A setup that used to work and stops working, because of a new PostgreSQL major version or a new operating system, is looked at whether the project is funded or not.</p>
           </div>
         </div>
         <div class="list-divided-item">
@@ -140,7 +140,7 @@ description: "What membership buys, what it does not, and the process behind it:
     <div class="content">
       <h2 class="h-lead"><i class="fa-solid fa-shield-halved section-icon"></i>Security</h2>
       <p class="subtitle">One process, the same for every user</p>
-      <p>Each repository has a security policy that says how to report a vulnerability privately, which versions are supported, and what to expect. Reports are acknowledged within 10 business days, assessed within 4 weeks, and closed within 6 months with a fix and a public advisory. These are targets for a single-maintainer project, and I tell reporters when I expect to miss one. Disclosure is coordinated and reporters are credited. Funding does not change any of this: security reports come before any other work.</p>
+      <p>Each repository has a security policy that says how to report a vulnerability privately, which versions are supported, and what to expect. Reports are acknowledged within 10 business days, assessed within 4 weeks, and closed within 6 months with a fix and a public advisory. These are targets, and I tell reporters when I expect to miss one. Disclosure is coordinated and reporters are credited. Funding does not change any of this: security reports come before any other work, and members get no access to private vulnerability details. Reports stay private for everyone until they are public, so that the people who reported and the people who fix are the only ones who know.</p>
     </div>
   </div>
 </section>
@@ -159,8 +159,8 @@ description: "What membership buys, what it does not, and the process behind it:
   <div class="wrapper">
     <div class="content">
       <h2 class="h-lead"><i class="fa-solid fa-door-open section-icon"></i>Continuity</h2>
-      <p class="subtitle">The question a single maintainer should expect</p>
-      <p>These projects have one maintainer, and I would rather you ask than assume. If I ever stop maintaining one of them, funders get written notice first. The code stays under its open source license, so anyone can take it over or fork it, and nothing about your usage depends on me. Funding exists precisely to make that day less likely.</p>
+      <p class="subtitle">What happens if I ever stop</p>
+      <p>If I ever stop maintaining one of these projects, funders get written notice first. The code stays under its open source license, so anyone can take it over or fork it, and nothing about your usage depends on me. Funding exists precisely to make that day less likely.</p>
     </div>
   </div>
 </section>
@@ -184,6 +184,7 @@ description: "What membership buys, what it does not, and the process behind it:
         <a href="/#pricing" class="btn btn-primary">See Pricing &amp; Tiers</a>
         <a href="mailto:dim@tapoueh.org" class="btn btn-secondary">Write to Dimitri</a>
       </div>
+      <p class="tier-note">This page is not a legally binding agreement. Use of the software is governed by its open source license, and your membership by the terms of your order, which do not include this page unless they say so.</p>
     </div>
   </div>
 </section>
